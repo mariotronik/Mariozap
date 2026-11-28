@@ -1,0 +1,40 @@
+name: Actualizar EPG Pluto TV (6 Canales)
+
+on:
+  schedule:
+    - cron: '0 */6 * * *' # Se actualiza automáticamente cada 6 horas
+  workflow_dispatch:      # Te permite ejecutarlo manualmente con un botón
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias
+        run: pip install requests
+
+      - name: Generar EPG XMLTV
+        run: python generar_epg_pluto.py
+
+      - name: Guardar y subir pluto_epg.xml
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add pluto_epg.xml
+          if git diff --cached --quiet; then
+            echo "Sin cambios en la guía"
+          else
+            git commit -m "Actualización automática de EPG Pluto TV"
+            git push
+          fi
