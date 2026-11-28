@@ -32,41 +32,67 @@ CANALES_OBJETIVO = {
 }
 
 def formatear_fecha_xmltv(iso_str):
-    # Convierte formato ISO de Pluto (2026-11-28T23:00:00.000Z) a XMLTV (20261128230000 +0000)
     dt = datetime.fromisoformat(iso_str.replace("Z", "+00:00"))
     return dt.strftime("%Y%m%d%H%M%S +0000")
+
+def obtener_token_pluto():
+    boot_url = "https://pluto.tv"
+    params = {
+        "appName": "web",
+        "appVersion": "8.0.0",
+        "deviceVersion": "120.0.0",
+        "deviceModel": "web",
+        "deviceMake": "chrome",
+        "deviceType": "web",
+        "clientID": str(uuid.uuid4()),
+        "clientModelNumber": "1.0.0",
+        "serverSideAds": "false"
+    }
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+        "X-Forwarded-For": "181.46.0.1"
+    }
+    r = requests.get(boot_url, params=params, headers=headers, timeout=20)
+    r.raise_for_status()
+    return r.json().get("sessionToken")
 
 def generar_epg():
     ahora = datetime.now(timezone.utc)
     inicio = (ahora - timedelta(hours=2)).strftime("%Y-%m-%dT%H:%M:%SZ")
     fin = (ahora + timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
 
-    # Consultamos la API de Pluto TV (usamos IP/región LATAM/AR o general por IDs)
-    url = f"https://pluto.tv{inicio}&stop={fin}"
+    print("Obteniendo sesión de Pluto TV...")
+    token = obtener_token_pluto()
+
+    url = "https://pluto.tv"
+    params = {
+        "channelIds": ",".join(CANALES_OBJETIVO.keys()),
+        "start": inicio,
+        "stop": fin
+    }
     headers = {
+        "Authorization": f"Bearer {token}",
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-        "X-Forwarded-For": "181.46.0.1" # IP de referencia Argentina/LATAM para traer guía en español
+        "X-Forwarded-For": "181.46.0.1"
     }
 
-    print("Descargando guía desde Pluto TV...")
-    respuesta = requests.get(url, headers=headers, timeout=30)
+    print("Descargando guía de tus 6 canales...")
+    respuesta = requests.get(url, params=params, headers=headers, timeout=30)
     respuesta.raise_for_status()
-    canales_api = respuesta.json()
+    datos = respuesta.json()
+    canales_api = datos.get("data", datos) if isinstance(datos, dict) else datos
 
-    # Crear raíz XMLTV
     tv = ET.Element("tv", {"generator-info-name": "PlutoCustomEPG"})
 
-    # 1. Agregar las definiciones de tus 6 canales
     for ch_id, info in CANALES_OBJETIVO.items():
         channel_el = ET.SubElement(tv, "channel", {"id": ch_id})
         display_name = ET.SubElement(channel_el, "display-name")
         display_name.text = info["nombre"]
         icon = ET.SubElement(channel_el, "icon", {"src": info["logo"]})
 
-    # 2. Filtrar y agregar la programación (timelines) solo de tus 6 canales
     programas_agregados = 0
     for canal in canales_api:
-        ch_id = canal.get("_id")
+        ch_id = canal.get("id") or canal.get("_id")
         if ch_id in CANALES_OBJETIVO:
             timelines = canal.get("timelines", [])
             for item in timelines:
@@ -99,7 +125,6 @@ def generar_epg():
                     desc_el = ET.SubElement(prog_el, "desc", {"lang": "es"})
                     desc_el.text = desc_texto
 
-                # Temporada y episodio si existen
                 temporada = episodio.get("season")
                 num_ep = episodio.get("number")
                 if temporada is not None and num_ep is not None:
@@ -108,7 +133,6 @@ def generar_epg():
 
                 programas_agregados += 1
 
-    # Guardar archivo XML con indentación limpia
     tree = ET.ElementTree(tv)
     ET.indent(tree, space="  ", level=0)
     tree.write("pluto_epg.xml", encoding="utf-8", xml_declaration=True)
@@ -116,4 +140,3 @@ def generar_epg():
 
 if __name__ == "__main__":
     generar_epg()
-
