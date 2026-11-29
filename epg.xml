@@ -3,13 +3,7 @@
   <channel id="ent-channel">
     <display-name>ENT Channel</display-name>
   </channel>
-  <programme channel="ent-channel" start="20261129045205 +0000" stop="20261129064824 +0000">
-    <title lang="es">Dos Tipos Peligrosos</title>
-    <desc lang="es">En la década de 1970, en Los Ángeles, un par de detectives privados incompatibles investigan una chica desaparecida y la misteriosa muerte de una estrella porno.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a2df8886c919508b00974eca32d00ea9?w=400" />
-  </programme>
-  <programme channel="ent-channel" start="20261129064824 +0000" stop="20261129090313 +0000">
+  <programme channel="ent-channel" start="20261129064320 +0000" stop="20261129090313 +0000">
     <title lang="es">El Mundo Según Garp</title>
     <desc lang="es">A struggling young writer finds his life and work dominated by his unfaithful wife and his radical feminist mother, whose best-selling manifesto turns her into a cultural icon.</desc>
     <category lang="es">Drama</category>
@@ -647,12 +641,6 @@
   <channel id="ent-family">
     <display-name>ENT Family</display-name>
   </channel>
-  <programme channel="ent-family" start="20261129044155 +0000" stop="20261129061719 +0000">
-    <title lang="es">Elementos</title>
-    <desc lang="es">En una ciudad en la que conviven el fuego, el agua, la tierra y el aire, una joven llena de fuego y un tipo que fluye descubrirán lo mucho que tienen en común.</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3eff7a4106b8dcf0295d31de827d0f64?w=400" />
-  </programme>
   <programme channel="ent-family" start="20261129061719 +0000" stop="20261129075928 +0000">
     <title lang="es">El gran Showman</title>
     <desc lang="es">Celebra el nacimiento del mundo del espectáculo y habla de un visionario que se levantó de la nada para crear un espectáculo que se convirtió en una sensación mundial.</desc>
@@ -2544,12 +2532,6 @@
   <channel id="ent-extreme">
     <display-name>ENT Extreme</display-name>
   </channel>
-  <programme channel="ent-extreme" start="20261129035806 +0000" stop="20261129061017 +0000">
-    <title lang="es">Enemigo Público</title>
-    <desc lang="es">La vida de Robert Clayton Dean va a cambiar. Una casualidad pondrá en peligro su feliz hogar y su brillante carrera como abogado cuando hasta sus manos llega una cinta de video con las imágenes del asesinato de un miembro del Congreso de los Estados Unidos, en la que aparecen...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c2fc2842a1f2fd4ed2d209f82d0f65df?w=400" />
-  </programme>
   <programme channel="ent-extreme" start="20261129061017 +0000" stop="20261129085805 +0000">
     <title lang="es">El resplandor</title>
     <desc lang="es">Una familia se dirige a un hotel aislado durante el invierno donde una presencia siniestra influye en la violencia del padre, mientras que su hijo psíquico ve horribles presentimientos tanto del pasado como del futuro.</desc>
@@ -3039,12 +3021,6 @@
   <channel id="ent-comedy">
     <display-name>ENT Comedy</display-name>
   </channel>
-  <programme channel="ent-comedy" start="20261129043542 +0000" stop="20261129060740 +0000">
-    <title lang="es">Sunshine Cleaning</title>
-    <desc lang="es">Rose y Norah Lorkowski son dos hermanas en paro que encuentran una particular forma de ganarse la vida: limpiar las escenas de crimen después de que la policía haya hecho su trabajo. Durante años, Rose (Amy Adams) fue líder de las animadoras y parecía tener un futuro prometedo...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9d483664b06d524e65989da5199a0273?w=400" />
-  </programme>
   <programme channel="ent-comedy" start="20261129060740 +0000" stop="20261129073639 +0000">
     <title lang="es">Don Jon</title>
     <desc lang="es">Jon Martello tiene un objetivo para todo en su vida: su apartamento, su automóvil, su familia, su iglesia y, por supuesto, las mujeres. Sus amigos incluso lo llaman Don Jon debido a su capacidad para sacar "10s" todos los fines de semana sin fallar. Sin embargo, incluso las me...</desc>
@@ -3862,13 +3838,7 @@
   <channel id="ent-movies">
     <display-name>ENT Movies</display-name>
   </channel>
-  <programme channel="ent-movies" start="20261129025953 +0000" stop="20261129052246 +0000">
-    <title lang="es">La caída del halcón negro</title>
-    <desc lang="es">En octubre de 1993, una unidad de élite del Ejército de Estados Unidos es enviada a Mogadiscio, la capital de Somalia, para realizar una misión en plena guerra civil. Sin embargo, lo que parecía ser una misión sencilla se convierte en una pesadilla.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/bd205835b08a8d88a231b7eed02a5556?w=400" />
-  </programme>
-  <programme channel="ent-movies" start="20261129052246 +0000" stop="20261129072125 +0000">
+  <programme channel="ent-movies" start="20261129052813 +0000" stop="20261129072125 +0000">
     <title lang="es">Amigos Intocables</title>
     <desc lang="es">Un hombre tetraplégico y millonario contrata como cuidador a domicilio a Driss, un inmigrante de un barrio marginal recién salido de la cárcel. Aunque no parece la persona más indicada, congenian hasta forjar una amistad tan sólida como inesperada.</desc>
     <category lang="es">Drama</category>
@@ -4363,24 +4333,6 @@
   <channel id="ent-drama">
     <display-name>ENT Drama</display-name>
   </channel>
-  <programme channel="ent-drama" start="20261129041305 +0000" stop="20261129051219 +0000">
-    <title lang="es">Hermanos de Sangre</title>
-    <desc lang="es">La Compañía Easy es enviada al pueblo de Haguenau. Este episodio está contado desde la perspectiva de David Webster, un soldado miembro desde la fundación de la compañía Easy que, por no haber estado en Bastogne, era tratado como un reemplazo, y el Tte. Jones de reemplazo inte...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/92104d632a3d73a47c5ae35be12bb2ca?w=400" />
-  </programme>
-  <programme channel="ent-drama" start="20261129051219 +0000" stop="20261129060121 +0000">
-    <title lang="es">Jack Ryan</title>
-    <desc lang="es">Jack y Mike se dirigen a un puesto avanzado misterioso y abandonado en Rusia para apoderarse del dispositivo nuclear Sokol, pero un visitante inesperado frustra sus planes. Mientras tanto, Petr busca rescatar a Alena, quien ha sido secuestrada por su propio jefe de seguridad.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5e46621fb89aa31019515a8787fa2948?w=400" />
-  </programme>
-  <programme channel="ent-drama" start="20261129060121 +0000" stop="20261129065840 +0000">
-    <title lang="es">The Pacific</title>
-    <desc lang="es">After leaving Melbourne, the weather works against the leathernecks as Leckie falls seriously ill and Sledge gets assigned to New Britain.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2fc6c288425d46904cedba46bc46db44?w=400" />
-  </programme>
   <programme channel="ent-drama" start="20261129065840 +0000" stop="20261129074610 +0000">
     <title lang="es">El Escudo</title>
     <desc lang="es">Lem's loyalty to Vic is tested when he's interrogated by Lt. Kavanaugh and Aceveda about the Strike Team's corrupt past.</desc>
@@ -4995,12 +4947,6 @@
   <channel id="ent-classic">
     <display-name>ENT Classic</display-name>
   </channel>
-  <programme channel="ent-classic" start="20261129044634 +0000" stop="20261129062635 +0000">
-    <title lang="es">Juegos sexuales</title>
-    <desc lang="es">Kathryn  y su hermanastro Sebastian, todavía estudiantes de bachillerato en un elitista instituto de Nueva York, deciden hacer una maquiavélica apuesta. Se trata de que Sebastian, un consumado Don Juan, se acueste con Annette, una joven que quiere permanecer virgen hasta su ma...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c8c6761cd186ec6d8eb7acd406858cab?w=400" />
-  </programme>
   <programme channel="ent-classic" start="20261129062635 +0000" stop="20261129085959 +0000">
     <title lang="es">Tiempos Violentos</title>
     <desc lang="es">Jules y Vincent, dos asesinos a sueldo con muy pocas luces, trabajan para Marsellus Wallace. Vincent le confiesa a Jules que Marsellus le ha pedido que cuide de Mia, su mujer. Jules le recomienda prudencia porque es muy peligroso sobrepasarse con la novia del jefe. Cuando lleg...</desc>
@@ -5689,12 +5635,6 @@
   <channel id="ent-life">
     <display-name>ENT Life</display-name>
   </channel>
-  <programme channel="ent-life" start="20261129030221 +0000" stop="20261129053908 +0000">
-    <title lang="es">La noche más oscura</title>
-    <desc lang="es">Tras varios años de investigación de la CIA, que incluyó torturas a prisioneros en Afganistán, y gracias sobre todo a la perserverancia y decisión de la agente especial Maya (Jessica Chastain), por fin el presidente Obama dio el visto bueno a la operación militar que acabó con...</desc>
-    <category lang="es">Suspense</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/619b783c460921d29010dc74f503caf1?w=400" />
-  </programme>
   <programme channel="ent-life" start="20261129053908 +0000" stop="20261129071928 +0000">
     <title lang="es">Camino a la redención</title>
     <desc lang="es">La vida de dos padres se cruza cuando uno de ellos se ve involucrado en un terrible atropello y se da a la fuga, dejando al hijo del otro muerto en la cuneta. Los dos hombres (Joaquin Phoenix y Mark Ruffalo) reaccionan de un modo inesperado.</desc>
