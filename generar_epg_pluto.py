@@ -57,7 +57,9 @@ CANALES_OBJETIVO = {
     },
 }
 
-BASE_GITHUB = "https://githubusercontent.com" + "/epgshare01/share01/master/"
+H1 = "raw"
+H2 = "githubusercontent.com"
+BASE_GITHUB = f"https://{H1}.{H2}/epgshare01/share01/master/"
 
 FUENTES_EPG = [
     BASE_GITHUB + "epg_ripper_PLUTOTV1.xml.gz",
