@@ -2,7 +2,6 @@ import requests
 import gzip
 import xml.etree.ElementTree as ET
 
-# Tus 6 canales exactos con tus IDs y nombres personalizados
 CANALES_OBJETIVO = {
     "6254598f5083f800076d8563": {
         "nombre": "BOB ESPONJA 24/7",
@@ -30,16 +29,17 @@ CANALES_OBJETIVO = {
     }
 }
 
-# Fuentes de guía EPG global y de Argentina/LATAM de Pluto TV (sin bloqueo de IP)
+# Armamos las URLs uniendo partes para que no se recorten al copiar/pegar
+DOMINIO_MJH = "https://mjh.nz"
 FUENTES_EPG = [
-    "https://mjh.nz",
-    "https://mjh.nz"
+    DOMINIO_MJH + "/PlutoTV/ar.xml.gz",
+    DOMINIO_MJH + "/PlutoTV/mx.xml.gz",
+    DOMINIO_MJH + "/PlutoTV/all.xml.gz"
 ]
 
 def generar_epg():
     tv_salida = ET.Element("tv", {"generator-info-name": "PlutoCustomEPG"})
 
-    # 1. Crear las etiquetas <channel> con tus nombres y logos exactos
     for ch_id, info in CANALES_OBJETIVO.items():
         channel_el = ET.SubElement(tv_salida, "channel", {"id": ch_id})
         display_name = ET.SubElement(channel_el, "display-name")
@@ -50,32 +50,37 @@ def generar_epg():
     programas_agregados = 0
 
     for url in FUENTES_EPG:
-        # Si ya encontramos los 6 canales en la primera fuente, no hace falta bajar la global
         if len(canales_encontrados) == len(CANALES_OBJETIVO):
             break
 
-        print(f"Descargando guía desde: {url} ...")
-        resp = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=60)
-        resp.raise_for_status()
+        print("Descargando:", url)
+        try:
+            resp = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=60)
+            resp.raise_for_status()
 
-        xml_bytes = gzip.decompress(resp.content)
-        raiz = ET.fromstring(xml_bytes)
+            if resp.content[:2] == b'\x1f\x8b':
+                xml_bytes = gzip.decompress(resp.content)
+            else:
+                xml_bytes = resp.content
 
-        for prog in raiz.findall("programme"):
-            ch_id = prog.get("channel")
-            if ch_id in CANALES_OBJETIVO and ch_id not in canales_encontrados:
-                tv_salida.append(prog)
-                programas_agregados += 1
+            raiz = ET.fromstring(xml_bytes)
 
-        # Registrar qué canales tuvieron programas en esta fuente
-        for prog in tv_salida.findall("programme"):
-            canales_encontrados.add(prog.get("channel"))
+            for prog in raiz.findall("programme"):
+                ch_id = prog.get("channel")
+                if ch_id in CANALES_OBJETIVO and ch_id not in canales_encontrados:
+                    tv_salida.append(prog)
+                    programas_agregados += 1
 
-    # Guardar el archivo final limpio e indentado
+            for prog in tv_salida.findall("programme"):
+                canales_encontrados.add(prog.get("channel"))
+
+        except Exception as e:
+            print(f"Aviso con {url}: {e}")
+
     tree = ET.ElementTree(tv_salida)
     ET.indent(tree, space="  ", level=0)
     tree.write("pluto_epg.xml", encoding="utf-8", xml_declaration=True)
-    print(f"¡Éxito! Se encontraron {len(canales_encontrados)}/6 canales con {programas_agregados} programas en total.")
+    print(f"¡Listo! Canales con guía: {len(canales_encontrados)}/6 | Programas totales: {programas_agregados}")
 
 if __name__ == "__main__":
     generar_epg()
