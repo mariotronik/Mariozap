@@ -3,8 +3,10 @@ import unicodedata
 import xml.etree.ElementTree as ET
 import requests
 
-LOGO_BOB = "https://imgur.com/nmZ2nId.png"
-LOGO_PPLUS = "https://wikimedia.org/wikipedia/commons/e/ea/Paramount%2B_logo.png"
+LOGO_BOB = "https://imgur.com" + "/nmZ2nId.png"
+LOGO_PPLUS = (
+    "https://wikimedia.org" + "/wikipedia/commons/e/ea/Paramount%2B_logo.png"
+)
 
 CANALES_OBJETIVO = {
     "6254598f5083f800076d8563": {
@@ -55,12 +57,13 @@ CANALES_OBJETIVO = {
     },
 }
 
-# Mirrors directos en GitHub (no bloquean GitHub Actions)
+BASE_GITHUB = "https://githubusercontent.com" + "/epgshare01/share01/master/"
+
 FUENTES_EPG = [
-    "https://githubusercontent.com",
-    "https://githubusercontent.com",
-    "https://githubusercontent.com",
-    "https://githubusercontent.com",
+    BASE_GITHUB + "epg_ripper_PLUTOTV1.xml.gz",
+    BASE_GITHUB + "epg_ripper_AR1.xml.gz",
+    BASE_GITHUB + "epg_ripper_MX1.xml.gz",
+    BASE_GITHUB + "epg_ripper_ES1.xml.gz",
 ]
 
 
@@ -91,51 +94,57 @@ def generar_epg():
       break
 
     print("Descargando:", url)
-    resp = requests.get(url, timeout=60)
-    print("Status:", resp.status_code, "Bytes:", len(resp.content))
-    if resp.status_code != 200:
-      continue
+    try:
+      resp = requests.get(url, timeout=60)
+      print("Status:", resp.status_code, "Bytes:", len(resp.content))
+      if resp.status_code != 200:
+        continue
 
-    xml_bytes = (
-        gzip.decompress(resp.content)
-        if resp.content[:2] == b"\x1f\x8b"
-        else resp.content
-    )
-    if not xml_bytes.lstrip().startswith(b"<?xml") and not xml_bytes.lstrip().startswith(b"<tv"):
-      print("Contenido no es XML válido, saltando fuente...")
-      continue
+      xml_bytes = (
+          gzip.decompress(resp.content)
+          if resp.content[:2] == b"\x1f\x8b"
+          else resp.content
+      )
+      if not xml_bytes.lstrip().startswith(
+          b"<?xml"
+      ) and not xml_bytes.lstrip().startswith(b"<tv"):
+        print("Contenido no es XML válido, saltando fuente...")
+        continue
 
-    raiz = ET.fromstring(xml_bytes)
+      raiz = ET.fromstring(xml_bytes)
 
-    mapa_ids = {}
-    ids_en_fuente = set()
+      mapa_ids = {}
+      ids_en_fuente = set()
 
-    for ch in raiz.findall("channel"):
-      id_fuente = ch.get("id", "")
-      nombre_fuente = limpiar_texto(ch.findtext("display-name", ""))
+      for ch in raiz.findall("channel"):
+        id_fuente = ch.get("id", "")
+        nombre_fuente = limpiar_texto(ch.findtext("display-name", ""))
 
-      for mi_id, info in CANALES_OBJETIVO.items():
-        if mi_id in canales_resueltos or mi_id in ids_en_fuente:
-          continue
-        if mi_id in id_fuente or any(
-            clave in nombre_fuente for clave in info["claves"]
-        ):
-          mapa_ids[id_fuente] = mi_id
-          ids_en_fuente.add(mi_id)
-          print(
-              f"OK -> {ch.findtext('display-name')} ({id_fuente}) asignado a"
-              f" {info['nombre']}"
-          )
-          break
+        for mi_id, info in CANALES_OBJETIVO.items():
+          if mi_id in canales_resueltos or mi_id in ids_en_fuente:
+            continue
+          if mi_id in id_fuente or any(
+              clave in nombre_fuente for clave in info["claves"]
+          ):
+            mapa_ids[id_fuente] = mi_id
+            ids_en_fuente.add(mi_id)
+            print(
+                f"OK -> {ch.findtext('display-name')} ({id_fuente}) asignado a"
+                f" {info['nombre']}"
+            )
+            break
 
-    for prog in raiz.findall("programme"):
-      id_fuente = prog.get("channel", "")
-      if id_fuente in mapa_ids:
-        prog.set("channel", mapa_ids[id_fuente])
-        tv_salida.append(prog)
-        programas_agregados += 1
+      for prog in raiz.findall("programme"):
+        id_fuente = prog.get("channel", "")
+        if id_fuente in mapa_ids:
+          prog.set("channel", mapa_ids[id_fuente])
+          tv_salida.append(prog)
+          programas_agregados += 1
 
-    canales_resueltos.update(ids_en_fuente)
+      canales_resueltos.update(ids_en_fuente)
+
+    except Exception as e:
+      print(f"Error en fuente {url}: {e}")
 
   tree = ET.ElementTree(tv_salida)
   ET.indent(tree, space="  ", level=0)
