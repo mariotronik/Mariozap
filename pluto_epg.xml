@@ -2,26 +2,26 @@
 <tv generator-info-name="PlutoCustomEPG">
   <channel id="6254598f5083f800076d8563">
     <display-name>BOB ESPONJA 24/7</display-name>
-    <icon src="https://imgur.com" />
+    <icon src="https://imgur.com/nmZ2nId.png" />
   </channel>
   <channel id="5dcdde78f080d900098550e4">
     <display-name>PARAMOUNT+ - COMEDIA</display-name>
-    <icon src="https://wikimedia.org" />
+    <icon src="https://wikimedia.org/wikipedia/commons/e/ea/Paramount%2B_logo.png" />
   </channel>
   <channel id="5dcb62e63d4d8f0009f36881">
     <display-name>PARAMOUNT+ - ACCIÓN</display-name>
-    <icon src="https://wikimedia.org" />
+    <icon src="https://wikimedia.org/wikipedia/commons/e/ea/Paramount%2B_logo.png" />
   </channel>
   <channel id="5dcddf1ed95e740009fef7ab">
     <display-name>PARAMOUNT+ - TERROR</display-name>
-    <icon src="https://wikimedia.org" />
+    <icon src="https://wikimedia.org/wikipedia/commons/e/ea/Paramount%2B_logo.png" />
   </channel>
   <channel id="624af40c004f8000079b784d">
     <display-name>PARAMOUNT+ - CRIMEN</display-name>
-    <icon src="https://wikimedia.org" />
+    <icon src="https://wikimedia.org/wikipedia/commons/e/ea/Paramount%2B_logo.png" />
   </channel>
   <channel id="5dcddfcb229eff00091b6bdf">
     <display-name>PARAMOUNT+ - DRAMA</display-name>
-    <icon src="https://wikimedia.org" />
+    <icon src="https://wikimedia.org/wikipedia/commons/e/ea/Paramount%2B_logo.png" />
   </channel>
 </tv>
