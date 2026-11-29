@@ -57,15 +57,13 @@ CANALES_OBJETIVO = {
     },
 }
 
-H1 = "raw"
-H2 = "githubusercontent.com"
-BASE_GITHUB = f"https://{H1}.{H2}/epgshare01/share01/master/"
+BASE_MJH = "https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/"
 
 FUENTES_EPG = [
-    BASE_GITHUB + "epg_ripper_PLUTOTV1.xml.gz",
-    BASE_GITHUB + "epg_ripper_AR1.xml.gz",
-    BASE_GITHUB + "epg_ripper_MX1.xml.gz",
-    BASE_GITHUB + "epg_ripper_ES1.xml.gz",
+    BASE_MJH + "ar.xml.gz",
+    BASE_MJH + "mx.xml.gz",
+    BASE_MJH + "es.xml.gz",
+    BASE_MJH + "all.xml.gz",
 ]
 
 
@@ -97,7 +95,12 @@ def generar_epg():
 
     print("Descargando:", url)
     try:
-      resp = requests.get(url, timeout=60)
+      resp = requests.get(
+          url,
+          headers={"User-Agent": "Mozilla/5.0"},
+          timeout=60,
+          allow_redirects=True,
+      )
       print("Status:", resp.status_code, "Bytes:", len(resp.content))
       if resp.status_code != 200:
         continue
@@ -107,12 +110,6 @@ def generar_epg():
           if resp.content[:2] == b"\x1f\x8b"
           else resp.content
       )
-      if not xml_bytes.lstrip().startswith(
-          b"<?xml"
-      ) and not xml_bytes.lstrip().startswith(b"<tv"):
-        print("Contenido no es XML válido, saltando fuente...")
-        continue
-
       raiz = ET.fromstring(xml_bytes)
 
       mapa_ids = {}
