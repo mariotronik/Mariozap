@@ -938,7 +938,7 @@ http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/462925.m3u8
 #EXTINF:-1 tvg-id="6254598f5083f800076d8563" tvg-logo="https://i.imgur.com/nmZ2nId.png" group-title="24/7 Horas", BOB ESPONJA 24/7 
 http://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
 
-#EXTINF:-1 xui-id="286672" tvg-id="" tvg-name="24/7 Los Simpson 8-14" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Los-simpson.logoespa%C3%B1ol.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="24/7 Horas", LOS SIMPSON 24/7
+#EXTINF:-1 tvg-id="286672" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b7/The_logo_simpsons_yellow.png" group-title="24/7 Horas", LOS SIMPSON 24/7
 https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_maniahd193.flv
 
 #EXTINF:-1 xui-id="317264" tvg-id="" tvg-name="24/7 DRAGÓN BALL Z - SAGA DE MAJIN BOO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Dragon_Ball_Z_Logo_A.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="24/7 Horas",DRAGÓN BALL Z 24/7
