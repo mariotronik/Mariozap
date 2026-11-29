@@ -15,35 +15,52 @@ CANALES_OBJETIVO = {
     "5dcdde78f080d900098550e4": {
         "nombre": "PARAMOUNT+ - COMEDIA",
         "logo": LOGO_PPLUS,
-        "claves": ["paramount+ comedia", "paramount comedia"],
+        "claves": [
+            "paramount+ comedia",
+            "paramount comedia",
+            "paramount+ - comedia",
+        ],
     },
     "5dcb62e63d4d8f0009f36881": {
         "nombre": "PARAMOUNT+ - ACCIÓN",
         "logo": LOGO_PPLUS,
-        "claves": ["paramount+ accion", "paramount accion"],
+        "claves": [
+            "paramount+ accion",
+            "paramount accion",
+            "paramount+ - accion",
+        ],
     },
     "5dcddf1ed95e740009fef7ab": {
         "nombre": "PARAMOUNT+ - TERROR",
         "logo": LOGO_PPLUS,
-        "claves": ["paramount+ terror", "paramount terror"],
+        "claves": [
+            "paramount+ terror",
+            "paramount terror",
+            "paramount+ - terror",
+        ],
     },
     "624af40c004f8000079b784d": {
         "nombre": "PARAMOUNT+ - CRIMEN",
         "logo": LOGO_PPLUS,
-        "claves": ["paramount+ crimen", "paramount crimen"],
+        "claves": [
+            "paramount+ crimen",
+            "paramount crimen",
+            "paramount+ - crimen",
+        ],
     },
     "5dcddfcb229eff00091b6bdf": {
         "nombre": "PARAMOUNT+ - DRAMA",
         "logo": LOGO_PPLUS,
-        "claves": ["paramount+ drama", "paramount drama"],
+        "claves": ["paramount+ drama", "paramount drama", "paramount+ - drama"],
     },
 }
 
+# Mirrors directos en GitHub (no bloquean GitHub Actions)
 FUENTES_EPG = [
-    "https://epgshare01.online",
-    "https://epgshare01.online",
-    "https://epgshare01.online",
-    "https://epgshare01.online",
+    "https://githubusercontent.com",
+    "https://githubusercontent.com",
+    "https://githubusercontent.com",
+    "https://githubusercontent.com",
 ]
 
 
@@ -74,15 +91,20 @@ def generar_epg():
       break
 
     print("Descargando:", url)
-    resp = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=60)
+    resp = requests.get(url, timeout=60)
     print("Status:", resp.status_code, "Bytes:", len(resp.content))
-    resp.raise_for_status()
+    if resp.status_code != 200:
+      continue
 
     xml_bytes = (
         gzip.decompress(resp.content)
         if resp.content[:2] == b"\x1f\x8b"
         else resp.content
     )
+    if not xml_bytes.lstrip().startswith(b"<?xml") and not xml_bytes.lstrip().startswith(b"<tv"):
+      print("Contenido no es XML válido, saltando fuente...")
+      continue
+
     raiz = ET.fromstring(xml_bytes)
 
     mapa_ids = {}
