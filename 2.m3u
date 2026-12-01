@@ -176,13 +176,11 @@ http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/telemundo.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="mov-ESPNPREMIUM.ar" tvg-name="mov-ESPNPREMIUM.ar" tvg-logo="https://raw.githubusercontent.com/mariotronik/LOGOS/refs/heads/main/ESPN_PREMIUM%20FINAL.png" group-title="Deportes",ESPN PREMIUM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215
-http://cdn-zapster-ros.trapemn.tv:1935/C-DatamL8845/ESPN_Premium_HD/chunks.m3u8
+http://cdn-zapster-ros.trapemn.tv:1935/C-DatamL8845/ESPN_Premium_HD/playlist.m3u8
 http://38.210.3.64:8090/play/a0ke/index.m3u8
 #http://45.188.229.33:8000/play/a1di/index.m3u8
-#http://181.209.80.115:8000/play/espn_premium_hd
-https://i.ibb.co/LrNsJsP/espnpremium.png
-https://r2.thesportsdb.com/images/media/channel/logo/7zpcyf1707916649.png
-https://r2.thesportsdb.com/images/media/channel/logo/7zpcyf1707916649.png
+
+
 
 
 
@@ -209,10 +207,6 @@ http://158.172.155.130:8000/play/a0ao/index.m3u8
 #EXTINF:-1 tvg-id="TNTSportsPremium.ar" tvg-logo="https://raw.githubusercontent.com/masterentertainment/listas/refs/heads/main/logos/TNTSP.png" group-title="Deportes", TNT SPORTS 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
 http://cdn-zapster-ros.trapemn.tv:1935/CD-Latam-DV1219/TNT_SPORTS_HD/playlist.m3u8
-ttp://38.210.3.64:8090/play/a0kl/index.m3u8
-http://cdn-zapster-ros.trapemn.tv:1935/CD-latam2135/TNT_SPORTS_HD/playlist.m3u8
-#http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/TNT_SPORTS/playlist.m3u8
-
 
 
 #EXTINF:-1 tvg-id="TNTSportsPremium.ar" tvg-logo="https://raw.githubusercontent.com/masterentertainment/listas/refs/heads/main/logos/TNTSP.png" group-title="Deportes", TNT SPORTS opc2
