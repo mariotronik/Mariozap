@@ -692,8 +692,8 @@ https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/o09knw
 
 #EXTINF:-1 tvg-id="Sony.pe" tvg-name="Sony Channel HD" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/113/CH_LOGO/800/542/0/0/86995730071579.png" group-title="Cine y Series", SONY CHANNEL 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
-http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=MzMwIExBVDogU29ueQ==&t=p&f=.m3u8
 http://38.210.3.64:8090/play/a0it/index.m3u8?hls
+http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=MzMwIExBVDogU29ueQ==&t=p&f=.m3u8
 #http://45.134.141.161:2200/ARG/Sony_HD/index.m3u8
 
 
