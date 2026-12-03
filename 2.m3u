@@ -1,4 +1,4 @@
-#EXTM3U  url-tvg="https://jarap.github.io/iptv-epg-argentina/epg.xml.gz, https://raw.githubusercontent.com/mariotronik/Mariozap/refs/heads/main/pluto_epg.xml, https://raw.githubusercontent.com/mariotronik/Mariozap/refs/heads/main/epg.xml, https://raw.githubusercontent.com/awiouy/webgrabplus/refs/heads/master/config/siteini.pack/International/gatotv.com.channels.xml, https://www.open-epg.com/files/argentina1.xml, https://www.open-epg.com/files/argentina2.xml, https://www.open-epg.com/files/argentina3.xml, https://www.open-epg.com/files/argentina4.xml, https://www.open-epg.com/files/argentina5.xml, https://www.open-epg.com/files/argentina6.xml, https://www.open-epg.com/files/argentina7.xml, https://github.com/RulexURY/epg/raw/refs/heads/main/epg/github.xml.gz,https://raw.githubusercontent.com/dvds1151/AR-TV/main/epg/artv-guide.xml,https://github.com/RulexURY/epg/raw/refs/heads/main/epg/github.xml.gz,https://github.com/iptv-org/epg/blob/master/sites/gatotv.com/gatotv.com.channels.xml,https://www.open-epg.com/files/peru1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ALJAZEERA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz"
+777#EXTM3U  url-tvg="https://jarap.github.io/iptv-epg-argentina/epg.xml.gz, https://raw.githubusercontent.com/mariotronik/Mariozap/refs/heads/main/pluto_epg.xml, https://raw.githubusercontent.com/mariotronik/Mariozap/refs/heads/main/epg.xml, https://raw.githubusercontent.com/awiouy/webgrabplus/refs/heads/master/config/siteini.pack/International/gatotv.com.channels.xml, https://www.open-epg.com/files/argentina1.xml, https://www.open-epg.com/files/argentina2.xml, https://www.open-epg.com/files/argentina3.xml, https://www.open-epg.com/files/argentina4.xml, https://www.open-epg.com/files/argentina5.xml, https://www.open-epg.com/files/argentina6.xml, https://www.open-epg.com/files/argentina7.xml, https://github.com/RulexURY/epg/raw/refs/heads/main/epg/github.xml.gz,https://raw.githubusercontent.com/dvds1151/AR-TV/main/epg/artv-guide.xml,https://github.com/RulexURY/epg/raw/refs/heads/main/epg/github.xml.gz,https://github.com/iptv-org/epg/blob/master/sites/gatotv.com/gatotv.com.channels.xml,https://www.open-epg.com/files/peru1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ALJAZEERA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz"
 
 https://www.open-epg.com/files/peru2.xml
 
@@ -538,24 +538,29 @@ http://cdn5.eco.cdn.moderntv.eu/econocable/stream/DREAMWORKS/40-hls/live-media.m
 
 #EXTINF:-1 tvg-name="Looney Tunes 24/7" tvg-logo="https://raw.githubusercontent.com/mariotronik/LOGOS/refs/heads/main/Looney%20tunes.png" group-title="🧸 24/7 - Dibujos Animados",Looney Tunes 24/7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/127685.m3u8
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/618.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 
 #EXTINF:-1 tvg-name="La Pantera Rosa 24/7" tvg-logo="https://i.pinimg.com/originals/40/35/fd/4035fd50756c96bc668643c98f246ef3.png" group-title="🧸 24/7 - Dibujos Animados",La Pantera Rosa 24/7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+http://xdplus.site:2082/live/Ferrao76/WCDNR/107989.m3u8
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/597.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://xdplus.site:2082/live/Ferrao76/WCDNR/107989.m3u8
 https://toppng.com/uploads/preview/antera-rosa-logo-11563597194aexmspiht6.png
 
 #EXTINF:-1 tvg-name="Tom and Jerry 24/7" tvg-logo="https://raw.githubusercontent.com/mariotronik/LOGOS/refs/heads/main/png-clipart-tom-and-jerry-tom-and-jerry-rw.png" group-title="🧸 24/7 - Dibujos Animados",Tom And Jerry 24/7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+http://ltv.ddns.net:8080/live/rs086808/mpZHKchMB/53209.m3u8
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/940.m3u8
 https://github.com/mariotronik/LOGOS/blob/main/png-clipart-tom-and-jerry-tom-and-jerry-rw.png
 https://www.pngkey.com/png/full/62-627903_tom-and-jerry-wallpapers-vector-tom-y-jerry.png
 
 #EXTINF:-1 tvg-name="Peppa Pig 24/7" tvg-logo="https://static.wikia.nocookie.net/viacom4633/images/2/2b/Peppa_Pig_logo.png/revision/latest?cb=20230530020526g" group-title="🧸 24/7 - Dibujos Animados",Peppa Pig 24/7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/53209.m3u8
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/760.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 
-#EXTINF:-1 tvg-name="El reino infantil 24/7" tvg-logo="https://www.elreinoinfantil.com/wp-content/uploads/2025/04/Contenedor_Logo_ERI_Nube_White-1.png" group-title="🧸 24/7 - Dibujos Animados",El Reino Infantil 24/7
+#EXTINF:-1 https://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/53209.m3u8-name="El reino infantil 24/7" tvg-logo="https://www.elreinoinfantil.com/wp-content/uploads/2025/04/Contenedor_Logo_ERI_Nube_White-1.png" group-title="🧸 24/7 - Dibujos Animados",El Reino Infantil 24/7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/490991.m3u8
 
