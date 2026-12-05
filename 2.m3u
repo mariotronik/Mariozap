@@ -319,6 +319,7 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/espn6-mux/playlist.m3u8
 #EXTHTTP:{"User-Agent":"SparkleTV/1.9.1 (Chromecast, Android 14) (Chromecast, Android 14)"}
 #EXTVLCOPT:http-user-agent=SparkleTV/1.9.1 (Chromecast, Android 14)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+http://liketv.xyz/alerua5897/24681012/142.m3u8
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/ESPN7/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DESPN7_stream_hu&_cdn_session=3534412477&_cdn_token=f1651ec4d9fe391d3c2fb7239c904ce251c247fa
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/espn7-mux/playlist.m3u8
 
@@ -328,8 +329,7 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/espn7-mux/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-http://216.155.91.47:8000/play/a0r6/index.m3u8
-
+http://liketv.xyz/live/alerua5897/24681012/496003.m3u8
 
 #EXTINF:-1 tvg-id="ESPN 2 A" group-title="Deportes" tvg-logo="https://e7.pngegg.com/pngimages/1002/931/png-clipart-espn-espn3-logo-espn-events-tcm-logo-miscellaneous-television.png", ESPN PLUS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
@@ -343,6 +343,7 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn_premium.stream/chunks.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
+http://23.153.217.158:8080/live/950056120tv/x334rews27/60351.m3u8
 http://45.134.141.161:2200/ARG/Formula_1_HD/tracks-v1a1/mono.m3u8
 
 
@@ -454,12 +455,12 @@ http://superxlatino.com:8880//live/whkhikadnz/s2gk2H4VDAp6/564187.m3u8
 
 #EXTINF:-1 tvg-id="DAZN1.Spain" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-1-es.png?raw=true" group-title="Deportes 🇪🇸",DAZN 1 🇪🇸 PPV
 #EXTVLCOPT:network-caching=1000
-http://45.134.141.161:2200/ARG/DAZN_1_HD/index.m3u8
-#http://10k.lucastv.pro:80/bMzUj4zG/eR7gYGT/201355
-#http://magmas.xyz:80/live/MyBOXXTV2024/SILVERsat173929HH/126454.ts
+http://23.153.217.158:8080/live/950056120tv/x334rews27/60263.m3u8
+http://magmas.xyz:80/live/MyBOXXTV2024/SILVERsat173929HH/126454.m3u8
 
 #EXTINF:-1 tvg-id="DAZN2.Spain" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-2-es.png?raw=true" group-title="Deportes 🇪🇸",DAZN 2 🇪🇸 PPV
 #EXTVLCOPT:network-caching=1000
+http://23.153.217.158:8080/live/950056120tv/x334rews27/60269.m3u8
 http://013tv.com:8080/F24657/f44540b5/64712
 #http://10k.lucastv.pro:80/bMzUj4zG/eR7gYGT/201356
 
@@ -472,6 +473,7 @@ http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/421372.m3u8
 
 #EXTINF:-1 tvg-id="ufc_network_latinoamerica" tvg-logo="https://i.ibb.co/jkxk9Bxr/ufc-PNG64.png" group-title="Deportes", UFC CHANNEL
 #EXTVLCOPT:network-caching=1000
+http://xui.ixtchel.site/live/rslamtv/dURqhHSswZ/507.m3u8
 http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/187368.m3u8
 
 
@@ -538,26 +540,24 @@ http://cdn5.eco.cdn.moderntv.eu/econocable/stream/DREAMWORKS/40-hls/live-media.m
 
 #EXTINF:-1 tvg-name="Looney Tunes 24/7" tvg-logo="https://raw.githubusercontent.com/mariotronik/LOGOS/refs/heads/main/Looney%20tunes.png" group-title="🧸 24/7 - Dibujos Animados",Looney Tunes 24/7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+http://xui.ixtchel.site/live/rslamtv/dURqhHSswZ/680.m3u8
 http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/127685.m3u8
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/618.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 
 #EXTINF:-1 tvg-name="La Pantera Rosa 24/7" tvg-logo="https://i.pinimg.com/originals/40/35/fd/4035fd50756c96bc668643c98f246ef3.png" group-title="🧸 24/7 - Dibujos Animados",La Pantera Rosa 24/7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-http://xdplus.site:2082/live/Ferrao76/WCDNR/107989.m3u8
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/597.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-https://xdplus.site:2082/live/Ferrao76/WCDNR/107989.m3u8
-https://toppng.com/uploads/preview/antera-rosa-logo-11563597194aexmspiht6.png
+http://miotv.cc:8080/live/tanogrijalva/MfBQu2PVwt/462930.m3u8
+
 
 #EXTINF:-1 tvg-name="Tom and Jerry 24/7" tvg-logo="https://raw.githubusercontent.com/mariotronik/LOGOS/refs/heads/main/png-clipart-tom-and-jerry-tom-and-jerry-rw.png" group-title="🧸 24/7 - Dibujos Animados",Tom And Jerry 24/7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-http://ltv.ddns.net:8080/live/rs086808/mpZHKchMB/53209.m3u8
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/940.m3u8
-https://github.com/mariotronik/LOGOS/blob/main/png-clipart-tom-and-jerry-tom-and-jerry-rw.png
-https://www.pngkey.com/png/full/62-627903_tom-and-jerry-wallpapers-vector-tom-y-jerry.png
+http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/53209.m3u8
+http://miotv.cc:8080/live/tanogrijalva/MfBQu2PVwt/479406.m3u8
+
 
 #EXTINF:-1 tvg-name="Peppa Pig 24/7" tvg-logo="https://static.wikia.nocookie.net/viacom4633/images/2/2b/Peppa_Pig_logo.png/revision/latest?cb=20230530020526g" group-title="🧸 24/7 - Dibujos Animados",Peppa Pig 24/7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/53209.m3u8
+http://xui.ixtchel.site/live/rslamtv/dURqhHSswZ/625.m3u8
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/760.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 
 #EXTINF:-1 https://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/53209.m3u8-name="El reino infantil 24/7" tvg-logo="https://www.elreinoinfantil.com/wp-content/uploads/2025/04/Contenedor_Logo_ERI_Nube_White-1.png" group-title="🧸 24/7 - Dibujos Animados",El Reino Infantil 24/7
