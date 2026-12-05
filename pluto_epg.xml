@@ -24,49 +24,6 @@
     <display-name>PARAMOUNT+ - DRAMA</display-name>
     <icon src="https://wikimedia.org/wikipedia/commons/e/ea/Paramount%2B_logo.png" />
   </channel>
-  <programme channel="5dcb62e63d4d8f0009f36881" start="20261205045400 +0000" stop="20261205064100 +0000">
-    <title>El Asalto del Vuelo</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Basado en una historia real, un equipo SWAT tiene la tarea de asaltar un avión de Air France secuestrado para salvar a sus pasajeros.</desc>
-    <icon src="https://images.pluto.tv/episodes/62d6fc75997d5700138e41a3/poster_1769747761559.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>00010101</date>
-    <series-id system="pluto">62d6fc73997d5700138e419c</series-id>
-    <category>Action</category>
-    <category>Movie</category>
-  </programme>
-  <programme channel="5dcb62e63d4d8f0009f36881" start="20261205064100 +0000" stop="20261205082500 +0000">
-    <title>Taxi 2- Alta Tensión</title>
-    <episode-num system="original-air-date">20000101000000 +0000</episode-num>
-    <desc>Un ministro japonés viaja a Marsella para firmar un acuerdo. Aquí, él es secuestrado. El detective Emilien une fuerzas con Daniel, conocido por su conducción eficiente, para salvar el día.</desc>
-    <icon src="https://images.pluto.tv/episodes/628251355bbb230014bd5d71/poster_1769034609313.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>20000101</date>
-    <series-id system="pluto">628251335bbb230014bd5d6a</series-id>
-    <category>Action Comedies</category>
-    <category>Action</category>
-    <category>Movie</category>
-  </programme>
-  <programme channel="5dcb62e63d4d8f0009f36881" start="20261205082500 +0000" stop="20261205100800 +0000">
-    <title>Taxi 3</title>
-    <episode-num system="original-air-date">20030129000000 +0000</episode-num>
-    <desc>Emilien y Daniel deben detener a una banda cuyos miembros se disfrazan de Papá Noel y, además, gestionar cambios importantes en sus relaciones personales.</desc>
-    <icon src="https://images.pluto.tv/episodes/6a904448873b1da921cd6ce4/poster_1787839561819.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>20030129</date>
-    <series-id system="pluto">6a904448873b1da921cd6cc5</series-id>
-    <category>Adventure</category>
-    <category>Action</category>
-    <category>Movie</category>
-  </programme>
-  <programme channel="5dcb62e63d4d8f0009f36881" start="20261205100800 +0000" stop="20261205115500 +0000">
-    <title>Taxi 4</title>
-    <episode-num system="original-air-date">20070214000000 +0000</episode-num>
-    <desc>Daniel, un conductor de un taxi muy especial en Marsella, lleva a tiempo a un famoso jugador de fútbol al estadio y luego ayuda a su torpe amigo de la policía, Émilien, a atrapar a un peligroso belga huido de su custodia.</desc>
-    <icon src="https://images.pluto.tv/episodes/6a9045b0e530723cdaeefb87/poster_1787839922476.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>20070214</date>
-    <series-id system="pluto">6a9045b0e530723cdaeefb68</series-id>
-    <category>Adventure</category>
-    <category>Action</category>
-    <category>Movie</category>
-  </programme>
   <programme channel="5dcb62e63d4d8f0009f36881" start="20261205115500 +0000" stop="20261205144400 +0000">
     <title>13 horas: los soldados secretos de Bengasi</title>
     <episode-num system="original-air-date">20160115000000 +0000</episode-num>
@@ -105,8 +62,8 @@
     <icon src="https://images.pluto.tv/episodes/641084fa8a5b2f001398b79b/poster_1769103721299.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>00010101</date>
     <series-id system="pluto">641084f88a5b2f001398b77b</series-id>
-    <category>Action Comedies</category>
     <category>Action</category>
+    <category>Action Comedies</category>
     <category>Movie</category>
   </programme>
   <programme channel="5dcb62e63d4d8f0009f36881" start="20261205203700 +0000" stop="20261205222100 +0000">
@@ -117,48 +74,59 @@
     <date>00010101</date>
     <series-id system="pluto">69fa0772fcc735ec753637b1</series-id>
     <category>B-Movie Horror</category>
+    <category>Movie</category>
     <category>Horror</category>
+  </programme>
+  <programme channel="5dcb62e63d4d8f0009f36881" start="20261205222100 +0000" stop="20261206000300 +0000">
+    <title>End of a Gun</title>
+    <episode-num system="original-air-date">20160101000000 +0000</episode-num>
+    <desc>Un guardia de seguridad del centro comercial, y exagente federal, se cruza con el ejecutor de un narcotraficante después de que salva a una mujer del peligro.</desc>
+    <icon src="https://images.pluto.tv/episodes/60e6fabdaf6eb3001305abf5/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20160101</date>
+    <series-id system="pluto">60e6fabcaf6eb3001305abef</series-id>
+    <category>Action</category>
     <category>Movie</category>
   </programme>
-  <programme channel="5dcdde78f080d900098550e4" start="20261205043000 +0000" stop="20261205063300 +0000">
-    <title>The Big White</title>
-    <episode-num system="original-air-date">20050312000000 +0000</episode-num>
-    <desc>Un agente de viajes endeudado (Robin Williams) intenta conseguir un millón de dólares afirmando que un cadáver es su hermano desaparecido.</desc>
-    <icon src="https://images.pluto.tv/episodes/66a90a0c7e516700138d053d/poster_1769537882095.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>20050312</date>
-    <series-id system="pluto">66a90a0a7e516700138d051d</series-id>
-    <category>Comedy</category>
+  <programme channel="5dcb62e63d4d8f0009f36881" start="20261206000300 +0000" stop="20261206015400 +0000">
+    <title>Wasabi</title>
+    <episode-num system="original-air-date">20010101000000 +0000</episode-num>
+    <desc>En Japón, para el funeral de su amor perdido hace mucho, un inspector francés duro descubre que también tiene una hija adolescente y que su vida corre peligro por la Yakuza.</desc>
+    <icon src="https://images.pluto.tv/episodes/63ac63cfeb85c500132e569c/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20010101</date>
+    <series-id system="pluto">63ac63cdeb85c500132e5695</series-id>
+    <category>Action</category>
+    <category>Action Comedies</category>
     <category>Movie</category>
-    <category>Dark Humor &amp; Black Comedies</category>
   </programme>
-  <programme channel="5dcdde78f080d900098550e4" start="20261205063300 +0000" stop="20261205084000 +0000">
-    <title>Caliente</title>
+  <programme channel="5dcb62e63d4d8f0009f36881" start="20261206015400 +0000" stop="20261206034700 +0000">
+    <title>Triple Amenaza</title>
+    <episode-num system="original-air-date">20190329000000 +0000</episode-num>
+    <desc>La hija de un multimillonario se convierte en el objetivo de un cartel criminal peligroso y eficiente. Con lo que no contaron fue que su protección se convertiría en tres mercenarios despiadados.</desc>
+    <icon src="https://images.pluto.tv/episodes/5f7b873ae4b56900138b7a64/poster_1769630761945.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20190329</date>
+    <series-id system="pluto">5f7b8733e4b56900138b7a5e</series-id>
+    <category>Action</category>
+    <category>Movie</category>
+  </programme>
+  <programme channel="5dcb62e63d4d8f0009f36881" start="20261206034700 +0000" stop="20261206053100 +0000">
+    <title>Willy's Wonderland</title>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Cinco obreros de la construcción en mala racha forman un espectáculo de striptease masculino.</desc>
-    <icon src="https://images.pluto.tv/episodes/6a4ebc42925ff998a670a32c/poster_1783544899494.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <desc>Un tranquilo vagabundo es engañado para que acepte un trabajo de conserje en el ahora condenado Willy's Wonderland.</desc>
+    <icon src="https://images.pluto.tv/episodes/69fa0773fcc735ec753637d0/poster_1777993588411.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>00010101</date>
-    <series-id system="pluto">6a4ebc41925ff998a670a30a</series-id>
-    <category>Comedy</category>
+    <series-id system="pluto">69fa0772fcc735ec753637b1</series-id>
+    <category>B-Movie Horror</category>
     <category>Movie</category>
+    <category>Horror</category>
   </programme>
-  <programme channel="5dcdde78f080d900098550e4" start="20261205084000 +0000" stop="20261205105500 +0000">
-    <title>Caliente 2</title>
-    <episode-num system="original-air-date">20200130000000 +0000</episode-num>
-    <desc>Cuando dos amigos deciden abrir su propio club de striptease en Miami, nada sale como lo habían planeado.</desc>
-    <icon src="https://images.pluto.tv/episodes/6a4ebe4fe65bfef07b719f66/poster_1783545424582.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>20200130</date>
-    <series-id system="pluto">6a4ebe4ee65bfef07b719f44</series-id>
-    <category>Comedy</category>
-    <category>Movie</category>
-  </programme>
-  <programme channel="5dcdde78f080d900098550e4" start="20261205105500 +0000" stop="20261205124500 +0000">
-    <title>Caliente 3</title>
-    <episode-num system="original-air-date">20251026000000 +0000</episode-num>
-    <desc>Para salir de sus problemas económicos, cinco amigos no tienen otra opción que volver al escenario y retomar el striptease.</desc>
-    <icon src="https://images.pluto.tv/episodes/6a4ec1e2099657513d5ae3d6/poster_1783546339621.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>20251026</date>
-    <series-id system="pluto">6a4ec020e65bfef07b7c6def</series-id>
-    <category>Comedy</category>
+  <programme channel="5dcb62e63d4d8f0009f36881" start="20261206053100 +0000" stop="20261206072600 +0000">
+    <title>Plan de Escape - El Rescate</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Ray Breslin (Sylvester Stallone) y su equipo vuelven a enfrentarse a lo que parece otro rescate rutinario, pero, muy pronto, se darán cuenta de que esta vez no es así.</desc>
+    <icon src="https://images.pluto.tv/episodes/5f7b8789e4b56900138b7e9c/poster_1769630041804.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>00010101</date>
+    <series-id system="pluto">5f7b8786e4b56900138b7e96</series-id>
+    <category>Action</category>
     <category>Movie</category>
   </programme>
   <programme channel="5dcdde78f080d900098550e4" start="20261205124500 +0000" stop="20261205143300 +0000">
@@ -168,8 +136,8 @@
     <icon src="https://images.pluto.tv/episodes/6936e0f4779bf41d1d4731d1/poster_1765204214557.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>20161123</date>
     <series-id system="pluto">6936e0f3779bf41d1d4731b2</series-id>
-    <category>Comedy</category>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme channel="5dcdde78f080d900098550e4" start="20261205143300 +0000" stop="20261205162900 +0000">
     <title>Bring it on</title>
@@ -179,8 +147,8 @@
     <date>00010101</date>
     <series-id system="pluto">5e0a2bfabe8fa6764e877108</series-id>
     <category>Romantic comedy</category>
-    <category>Comedy</category>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme channel="5dcdde78f080d900098550e4" start="20261205162900 +0000" stop="20261205185900 +0000">
     <title>Un amigo como tú</title>
@@ -189,8 +157,8 @@
     <icon src="https://images.pluto.tv/episodes/697cb259f6a1c14c09e5232d/poster_1777922644796.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>20140822</date>
     <series-id system="pluto">697cb258f6a1c14c09e5230f</series-id>
-    <category>Comedy</category>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme channel="5dcdde78f080d900098550e4" start="20261205185900 +0000" stop="20261205205400 +0000">
     <title>I love you Phillip Morris</title>
@@ -199,8 +167,8 @@
     <icon src="https://images.pluto.tv/episodes/5e6a42bee2fa10001becd32a/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>20090101</date>
     <series-id system="pluto">5e6a42bde2fa10001becd324</series-id>
-    <category>Comedy</category>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme channel="5dcdde78f080d900098550e4" start="20261205205400 +0000" stop="20261205230700 +0000">
     <title>¿QUIÉN @#*%$ ES PAPÁ?</title>
@@ -209,74 +177,50 @@
     <icon src="https://images.pluto.tv/episodes/697a0f6271e7de966e1b33ae/poster_1777988169727.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>00010101</date>
     <series-id system="pluto">697a0f6171e7de966e1b338f</series-id>
+    <category>Movie</category>
     <category>Comedy</category>
-    <category>Movie</category>
   </programme>
-  <programme channel="5dcddf1ed95e740009fef7ab" start="20261205041900 +0000" stop="20261205061400 +0000">
-    <title>Cubo Cero</title>
-    <episode-num system="original-air-date">20050222000000 +0000</episode-num>
-    <desc>Un grupo de participantes forzados, se mueve frenéticamente a través de una construcción ominosa de habitaciones en forma de cubo. Encontrar la salida real, sin embargo, puede no ofrecer la libertad que uno busca.</desc>
-    <icon src="https://images.pluto.tv/episodes/5ef7cf2c59900d0014d46b7c/poster_1761667698672.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>20050222</date>
-    <series-id system="pluto">5ef7cf2c59900d0014d46b64</series-id>
-    <category>Science fiction</category>
-    <category>Foreign Sci-Fi &amp; Fantasy</category>
+  <programme channel="5dcdde78f080d900098550e4" start="20261205230700 +0000" stop="20261206011700 +0000">
+    <title>Persiguiendo a Betty</title>
+    <episode-num system="original-air-date">20000511000000 +0000</episode-num>
+    <desc>La obsesión postraumática de una viuda con una estrella de telenovela.</desc>
+    <icon src="https://images.pluto.tv/episodes/6826044f00cabfe6fec3d165/poster_1778873775725.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20000511</date>
+    <series-id system="pluto">6826044d00cabfe6fec3d143</series-id>
+    <category>Dark Humor &amp; Black Comedies</category>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
-  <programme channel="5dcddf1ed95e740009fef7ab" start="20261205061400 +0000" stop="20261205080500 +0000">
-    <title>JACK - En la Caja Maldita 2 - El Despertar</title>
-    <episode-num system="original-air-date">20220103000000 +0000</episode-num>
-    <desc>Cuando una mujer moribunda abre un juguete antiguo, una caja sorpresa con un payaso adentro, hace un trato con el demonio dentro de ella que curaría su enfermedad a cambio de traer seis víctimas inocentes.</desc>
-    <icon src="https://images.pluto.tv/episodes/694945116a2e5eeebcd5ba6e/poster_1766416839749.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>20220103</date>
-    <series-id system="pluto">694945106a2e5eeebcd5ba4f</series-id>
-    <category>Supernatural Horror</category>
-    <category>Horror</category>
+  <programme channel="5dcdde78f080d900098550e4" start="20261206011700 +0000" stop="20261206030500 +0000">
+    <title>Un Santa No Tan Santo 2</title>
+    <episode-num system="original-air-date">20161123000000 +0000</episode-num>
+    <desc>El codicioso Willie vive del odio y el whisky barato. Se alía de nuevo con su compañero, el irritable Marcus, para intentar desmantelar una organización benéfica en Chicago en Nochebuena.</desc>
+    <icon src="https://images.pluto.tv/episodes/6936e0f4779bf41d1d4731d1/poster_1765204214557.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20161123</date>
+    <series-id system="pluto">6936e0f3779bf41d1d4731b2</series-id>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
-  <programme channel="5dcddf1ed95e740009fef7ab" start="20261205080500 +0000" stop="20261205094100 +0000">
-    <title>[REC]³: Génesis</title>
-    <episode-num system="original-air-date">20120907000000 +0000</episode-num>
-    <desc>El día de la boda de una pareja se convierte en una pesadilla cuando algunos de los invitados comienzan a mostrar síntomas de una extraña enfermedad.</desc>
-    <icon src="https://images.pluto.tv/episodes/69fa08c64c1064447fe5b226/poster_1777993927240.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>20120907</date>
-    <series-id system="pluto">69fa08c54c1064447fe5b206</series-id>
-    <category>B-Movie Horror</category>
-    <category>Horror</category>
-    <category>Movie</category>
-  </programme>
-  <programme channel="5dcddf1ed95e740009fef7ab" start="20261205094100 +0000" stop="20261205112100 +0000">
-    <title>[REC]²</title>
-    <episode-num system="original-air-date">20100907000000 +0000</episode-num>
-    <desc>Un médico y un equipo SWAT entran en un edificio en cuarentena donde un virus ha convertido a los residentes en una manada de monstruos voraces.</desc>
-    <icon src="https://images.pluto.tv/episodes/69fa0a294a77e2cd154d9795/poster_1777994282606.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>20100907</date>
-    <series-id system="pluto">69fa0a284a77e2cd154d9776</series-id>
-    <category>B-Movie Horror</category>
-    <category>Horror</category>
-    <category>Movie</category>
-  </programme>
-  <programme channel="5dcddf1ed95e740009fef7ab" start="20261205112100 +0000" stop="20261205130600 +0000">
-    <title>Ecos Mortales 2</title>
-    <episode-num system="original-air-date">20071120000000 +0000</episode-num>
-    <desc>Después de arriesgar su vida por su país, Ted Cogan regresa a casa desde Irak. Pero cuando imágenes de pesadilla comienzan a atormentar al soldado, se da cuenta de que sus heridas de batalla son más profundas de lo que pensaba y con un recuerdo inesperado</desc>
-    <icon src="https://images.pluto.tv/episodes/655e1d15620638001373e335/poster_1769205961293.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>20071120</date>
-    <series-id system="pluto">655e1d14620638001373e30e</series-id>
-    <category>Supernatural Horror</category>
-    <category>Horror</category>
-    <category>Movie</category>
-  </programme>
-  <programme channel="5dcddf1ed95e740009fef7ab" start="20261205130600 +0000" stop="20261205140000 +0000">
-    <title>La maldición de la bruja de Blair</title>
+  <programme channel="5dcdde78f080d900098550e4" start="20261206030500 +0000" stop="20261206045700 +0000">
+    <title>Austin Powers - Súper Agente</title>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Documental que explora la vida de la bruja de Blair y los tres estudiantes de cine desaparecidos.</desc>
-    <icon src="https://images.pluto.tv/episodes/65561689727df0001a7e3a28/poster_1769026322428.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <desc>Un agente secreto de los años sesenta es sacado a la luz en los años noventa.</desc>
+    <icon src="https://images.pluto.tv/episodes/67ebdf28763d6b068fae13eb/poster_1778803562802.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>00010101</date>
-    <series-id system="pluto">65561688727df0001a7e3a09</series-id>
-    <category>Horror</category>
+    <series-id system="pluto">67ebdf27763d6b068fae13c9</series-id>
     <category>Movie</category>
-    <category>Satanic Stories</category>
+    <category>Best of British Humor</category>
+    <category>Comedy</category>
+  </programme>
+  <programme channel="5dcdde78f080d900098550e4" start="20261206045700 +0000" stop="20261206063600 +0000">
+    <title>No es otra pelÍcula de Amor</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Nueva comedia de los creadores de "Scary Movie", que en esta ocasión parodian todo tipo de comedias románticas.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a19a88df667431af67db0ce/poster_1780066446499.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>00010101</date>
+    <series-id system="pluto">6a19a88cf667431af67db0af</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme channel="5dcddf1ed95e740009fef7ab" start="20261205140000 +0000" stop="20261205153700 +0000">
     <title>Hellraiser: Juicio</title>
@@ -285,9 +229,9 @@
     <icon src="https://images.pluto.tv/episodes/65550f9d2a6001001a13722c/poster_1769114883348.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>20180213</date>
     <series-id system="pluto">65550f9b2a6001001a13720d</series-id>
-    <category>Horror</category>
-    <category>Movie</category>
     <category>Satanic Stories</category>
+    <category>Movie</category>
+    <category>Horror</category>
   </programme>
   <programme channel="5dcddf1ed95e740009fef7ab" start="20261205153700 +0000" stop="20261205170400 +0000">
     <title>Hellraiser: Revelations</title>
@@ -297,8 +241,8 @@
     <date>20111018</date>
     <series-id system="pluto">65c530e1d22ce5001432ce8e</series-id>
     <category>Creature Features</category>
-    <category>Horror</category>
     <category>Movie</category>
+    <category>Horror</category>
   </programme>
   <programme channel="5dcddf1ed95e740009fef7ab" start="20261205170400 +0000" stop="20261205190600 +0000">
     <title>No mires</title>
@@ -318,8 +262,8 @@
     <date>20131011</date>
     <series-id system="pluto">6553a8fc4827fc001a484b34</series-id>
     <category>Slashers and Serial Killers</category>
-    <category>Horror</category>
     <category>Movie</category>
+    <category>Horror</category>
   </programme>
   <programme channel="5dcddf1ed95e740009fef7ab" start="20261205205200 +0000" stop="20261205225300 +0000">
     <title>Feroz</title>
@@ -328,52 +272,53 @@
     <icon src="https://images.pluto.tv/episodes/5e5d09146bcaef001bb16dda/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>20011023</date>
     <series-id system="pluto">5e5d09126bcaef001bb16dd4</series-id>
-    <category>Horror</category>
+    <category>Movie</category>
     <category>Werewolves</category>
-    <category>Movie</category>
+    <category>Horror</category>
   </programme>
-  <programme channel="5dcddfcb229eff00091b6bdf" start="20261205043900 +0000" stop="20261205062900 +0000">
-    <title>EVA + CANDELA</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>La ambición profesional de dos mujeres fuertes e independientes las une, pero también es lo que finalmente las separa, ya que somos testigos de su intensa metamorfosis amorosa en medio de etapas</desc>
-    <icon src="https://images.pluto.tv/episodes/64b98d18ab3edd0013fedcb4/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>00010101</date>
-    <series-id system="pluto">64b98b3a0a21a3001312cf9a</series-id>
-    <category>Drama</category>
+  <programme channel="5dcddf1ed95e740009fef7ab" start="20261205225300 +0000" stop="20261206004500 +0000">
+    <title>Ginger Snaps 2</title>
+    <episode-num system="original-air-date">20201214000000 +0000</episode-num>
+    <desc>Una horrible transformación ocurre en una joven obsesionada con la muerte y su hermana tras ser atacadas por una bestia.</desc>
+    <icon src="https://images.pluto.tv/episodes/5fda4b1548bae9001a2e3862/poster_1769547966691.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20201214</date>
+    <series-id system="pluto">5fda4b1448bae9001a2e385c</series-id>
     <category>Movie</category>
+    <category>Supernatural Horror</category>
+    <category>Horror</category>
   </programme>
-  <programme channel="5dcddfcb229eff00091b6bdf" start="20261205062900 +0000" stop="20261205080800 +0000">
-    <title>La doble vida con Velvet</title>
-    <episode-num system="original-air-date">20131012000000 +0000</episode-num>
-    <desc>Un hombre sorprende a su antigua amante al afirmar que dejó a su esposa. Sin embargo, en poco tiempo, una oscura historia entre los dos se enfoca.</desc>
-    <icon src="https://images.pluto.tv/episodes/5efca14e59900d0014d585f7/poster_1769638682194.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>20131012</date>
-    <series-id system="pluto">5efca14559900d0014d585ef</series-id>
-    <category>Romance</category>
-    <category>Indie Romance</category>
+  <programme channel="5dcddf1ed95e740009fef7ab" start="20261206004500 +0000" stop="20261206023700 +0000">
+    <title>Ginger Snaps 3, El Origen</title>
+    <episode-num system="original-air-date">20040907000000 +0000</episode-num>
+    <desc>Ambientada en Canadá 1815, las hermanas Ginger (Katharine Isabelle) y Brigitte (Emily Perkins) sobreviven después de que su pequeño bote se vuelca y pierden a sus padres.</desc>
+    <icon src="https://images.pluto.tv/episodes/5fbfce20861be7001a6bfadb/poster_1769555522003.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20040907</date>
+    <series-id system="pluto">5fbfce1f861be7001a6bfad5</series-id>
     <category>Movie</category>
+    <category>Supernatural Horror</category>
+    <category>Horror</category>
   </programme>
-  <programme channel="5dcddfcb229eff00091b6bdf" start="20261205080800 +0000" stop="20261205095100 +0000">
-    <title>Besos escondidos</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Nathan vive solo con su padre. Le invitan a una fiesta y se enamora de Luis. Ambos se encuentran solos y se besan, pero alguien les toma una foto. La foto es publicada en Facebook y una tormenta comienza en sus vidas enfrentando intimidación y rechazo.</desc>
-    <icon src="https://images.pluto.tv/episodes/63cabd52e8fb16001a7f98af/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>00010101</date>
-    <series-id system="pluto">63cabd50e8fb16001a7f988f</series-id>
-    <category>Romance</category>
-    <category>Drama</category>
+  <programme channel="5dcddf1ed95e740009fef7ab" start="20261206023700 +0000" stop="20261206042600 +0000">
+    <title>Leprechaun</title>
+    <episode-num system="original-air-date">19930108000000 +0000</episode-num>
+    <desc>Un horrible duende se vuelve loco después de que su preciosa bolsa de monedas de oro es robada. Utiliza todos sus poderes mágicos y destructivos para engañar, aterrorizar y matar a cualquiera que tenga la mala suerte de impedir su incesante búsqueda.</desc>
+    <icon src="https://images.pluto.tv/episodes/63c80adae83c9500139ff6c9/poster_1769754602140.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>19930108</date>
+    <series-id system="pluto">63c80ad8e83c9500139ff6c3</series-id>
+    <category>Teen Screams</category>
     <category>Movie</category>
+    <category>Horror</category>
   </programme>
-  <programme channel="5dcddfcb229eff00091b6bdf" start="20261205095100 +0000" stop="20261205114300 +0000">
-    <title>Querida Zoe</title>
-    <episode-num system="original-air-date">20220809000000 +0000</episode-num>
-    <desc>Cuando Tess y su familia sufren una pérdida inimaginable, encuentra el apoyo de una fuente sorprendente: su padre biológico, un holgazán adorable del lado equivocado de las vías, y el delincuente juvenil encantador pero peligroso de al lado.</desc>
-    <icon src="https://images.pluto.tv/episodes/6a0c73ef7918fece0181b1d8/poster_1779201009032.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>20220809</date>
-    <series-id system="pluto">6a0c73ef7918fece0181b1b9</series-id>
-    <category>Drama</category>
+  <programme channel="5dcddf1ed95e740009fef7ab" start="20261206042600 +0000" stop="20261206061100 +0000">
+    <title>Leprechaun 2</title>
+    <episode-num system="original-air-date">19931231000000 +0000</episode-num>
+    <desc>El pequeño y malvado irlandés vuelve a causar estragos sangrientos en su interminable búsqueda por compañía femenina en esta secuela de LEPRECHAUN de 1993.</desc>
+    <icon src="https://images.pluto.tv/episodes/5e5f3a6b725522001444e558/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>19931231</date>
+    <series-id system="pluto">5e5f3a6b725522001444e556</series-id>
     <category>Movie</category>
-    <category>Independent Drama</category>
+    <category>Supernatural Horror</category>
+    <category>Horror</category>
   </programme>
   <programme channel="5dcddfcb229eff00091b6bdf" start="20261205114300 +0000" stop="20261205142600 +0000">
     <title>No Dispare</title>
@@ -392,9 +337,9 @@
     <icon src="https://images.pluto.tv/episodes/5f7b876ae4b56900138b7ca4/poster_1769630409321.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>20140731</date>
     <series-id system="pluto">5f7b8767e4b56900138b7c9e</series-id>
+    <category>Independent Drama</category>
     <category>Drama</category>
     <category>Movie</category>
-    <category>Independent Drama</category>
   </programme>
   <programme channel="5dcddfcb229eff00091b6bdf" start="20261205162700 +0000" stop="20261205190200 +0000">
     <title>Camino a la libertad</title>
@@ -424,59 +369,49 @@
     <date>00010101</date>
     <series-id system="pluto">604b91d8b2b870001a05eeca</series-id>
     <category>Drama</category>
+    <category>Movie</category>
     <category>Dramedy</category>
-    <category>Movie</category>
   </programme>
-  <programme channel="624af40c004f8000079b784d" start="20261205032400 +0000" stop="20261205054600 +0000">
-    <title>Mr. &amp; Mrs. Smith</title>
+  <programme channel="5dcddfcb229eff00091b6bdf" start="20261205234700 +0000" stop="20261206015600 +0000">
+    <title>El Ilusionista</title>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Una pareja aburrida se sorprende al saber que ambos son unos asesinos contratados por agencias de la competencia para matarse entre ellos.</desc>
-    <icon src="https://images.pluto.tv/episodes/68f2a47cd279ff480519b94c/poster_1760758695254.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <desc>En Viena de 1900, Eisenheim cautiva con sus espectáculos de magia e ilusionismo. Sus poderes sobrenaturales llegan a oídos del príncipe heredero Leopold.Sospechando un fraude,Leopold encarga al inspector de policía Uhl que vigile de cerca al mago.</desc>
+    <icon src="https://images.pluto.tv/episodes/604b91eab2b870001a05f05f/poster_1777902481620.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>00010101</date>
-    <series-id system="pluto">68f2a47bd279ff480519b92c</series-id>
-    <category>Action Comedies</category>
-    <category>Action</category>
-    <category>Movie</category>
-  </programme>
-  <programme channel="624af40c004f8000079b784d" start="20261205054600 +0000" stop="20261205075400 +0000">
-    <title>Del Crepúsculo al Amanecer</title>
-    <episode-num system="original-air-date">19960119000000 +0000</episode-num>
-    <desc>En este clásico de Tarantino, los bandidos hermanos Gecko ¡cometen una ola de crímenes! Secuestran a un padre y sus dos hijos, y se esconden en un bar mexicano. Pero se enfrentarán a los clientes del bar y se unirán a sus rehenes para sobrevivir.</desc>
-    <icon src="https://images.pluto.tv/episodes/6a84c3d2ef1ef94779630bda/poster_1791583204119.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>19960119</date>
-    <series-id system="pluto">6a84c3d2ef1ef94779630ae1</series-id>
-    <category>Foreign Horror</category>
-    <category>Horror</category>
-    <category>Movie</category>
-  </programme>
-  <programme channel="624af40c004f8000079b784d" start="20261205075400 +0000" stop="20261205094200 +0000">
-    <title>Un Santa No Tan Santo 2</title>
-    <episode-num system="original-air-date">20161123000000 +0000</episode-num>
-    <desc>El codicioso Willie vive del odio y el whisky barato. Se alía de nuevo con su compañero, el irritable Marcus, para intentar desmantelar una organización benéfica en Chicago en Nochebuena.</desc>
-    <icon src="https://images.pluto.tv/episodes/6936e0f4779bf41d1d4731d1/poster_1765204214557.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>20161123</date>
-    <series-id system="pluto">6936e0f3779bf41d1d4731b2</series-id>
-    <category>Comedy</category>
-    <category>Movie</category>
-  </programme>
-  <programme channel="624af40c004f8000079b784d" start="20261205094200 +0000" stop="20261205112700 +0000">
-    <title>BUENOS DÍAS, ASESINO</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>A Ana Gray, agente del FBI, le asignan el caso de un secuestrador y comienza a notar un patrón en las acciones del perpetrador. Sin embargo, justo cuando parece acercarse a la resolución, un giro inesperado la hace cuestionar su teoría.</desc>
-    <icon src="https://images.pluto.tv/episodes/6adb4c44a586c4b3c9c276cb/poster_1792756805264.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>00010101</date>
-    <series-id system="pluto">6adb4c44a586c4b3c9c276ac</series-id>
+    <series-id system="pluto">604b91e9b2b870001a05f059</series-id>
+    <category>Historical Drama</category>
     <category>Drama</category>
     <category>Movie</category>
   </programme>
-  <programme channel="624af40c004f8000079b784d" start="20261205112700 +0000" stop="20261205131800 +0000">
-    <title>Un caballero y su revólver</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Forrest Tucker es un apuesto ladrón de bancos que durante sus 70 años de vida ha logrado escaparse 18 veces de prisión. Retirado del oficio, Tucker vive en un hogar de jubilados y ha encontrado en Jewel, el amor de su vida.</desc>
-    <icon src="https://images.pluto.tv/episodes/5f7b86a7e4b56900138b71a6/poster_1769631481665.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>00010101</date>
-    <series-id system="pluto">5f7b86a5e4b56900138b71a0</series-id>
-    <category>Comedy</category>
+  <programme channel="5dcddfcb229eff00091b6bdf" start="20261206015600 +0000" stop="20261206035300 +0000">
+    <title>Tráfico de Mujeres</title>
+    <episode-num system="original-air-date">20200101000000 +0000</episode-num>
+    <desc>En esta historia inspirada en personajes reales, tres niñas de Estados Unidos, Nigeria e India son traficadas a través de una elaborada red global y esclavizadas en un burdel de Texas que deben intentar un atrevido escape para recuperar su libertad.</desc>
+    <icon src="https://images.pluto.tv/episodes/5fda40a4aabcdd001aaf45b6/poster_1769544361483.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20200101</date>
+    <series-id system="pluto">5fda40a3aabcdd001aaf45b0</series-id>
+    <category>Drama</category>
+    <category>Movie</category>
+  </programme>
+  <programme channel="5dcddfcb229eff00091b6bdf" start="20261206035300 +0000" stop="20261206063600 +0000">
+    <title>No Dispare</title>
+    <episode-num system="original-air-date">20181010000000 +0000</episode-num>
+    <desc>A los 9 años, David perdió a sus padres y a su hermana en una masacre en una tienda y ahora tiene que vivir con sus abuelos. Su abuelo tiene la tarea casi imposible de dar a David una nueva perspectiva de la vida, del futuro.</desc>
+    <icon src="https://images.pluto.tv/episodes/656f466224664a001350cc75/poster_1769206682584.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20181010</date>
+    <series-id system="pluto">656f465f24664a001350cc56</series-id>
+    <category>Drama</category>
+    <category>Movie</category>
+  </programme>
+  <programme channel="5dcddfcb229eff00091b6bdf" start="20261206063600 +0000" stop="20261206083700 +0000">
+    <title>Frontera</title>
+    <episode-num system="original-air-date">20140731000000 +0000</episode-num>
+    <desc>Película independiente situada en la peligrosa frontera entre México y Estados Unidos. Tras cruzar la frontera de manera ilegal, Miguel, es acusado injustamente de asesinar a la esposa de un sheriff de Arizona.</desc>
+    <icon src="https://images.pluto.tv/episodes/5f7b876ae4b56900138b7ca4/poster_1769630409321.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20140731</date>
+    <series-id system="pluto">5f7b8767e4b56900138b7c9e</series-id>
+    <category>Independent Drama</category>
+    <category>Drama</category>
     <category>Movie</category>
   </programme>
   <programme channel="624af40c004f8000079b784d" start="20261205131800 +0000" stop="20261205150600 +0000">
@@ -486,8 +421,8 @@
     <icon src="https://images.pluto.tv/episodes/6936e0f4779bf41d1d4731d1/poster_1765204214557.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>20161123</date>
     <series-id system="pluto">6936e0f3779bf41d1d4731b2</series-id>
-    <category>Comedy</category>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme channel="624af40c004f8000079b784d" start="20261205150600 +0000" stop="20261205171700 +0000">
     <title>Revolver</title>
@@ -526,108 +461,49 @@
     <icon src="https://images.pluto.tv/episodes/5f11c805839ac60013cc7e19/poster_1769628242052.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>20140523</date>
     <series-id system="pluto">5f11c804839ac60013cc7e13</series-id>
+    <category>Independent Drama</category>
     <category>Drama</category>
     <category>Movie</category>
-    <category>Independent Drama</category>
   </programme>
-  <programme channel="6254598f5083f800076d8563" start="20261205050000 +0000" stop="20261205060000 +0000">
-    <title>Bob Esponja Pantalones Cuadrados</title>
-    <live />
-    <episode-num system="original-air-date">20261205050000 +0000</episode-num>
-    <desc>Bob Esponja Pantalones Cuadrados</desc>
-    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
-    <category>Series</category>
+  <programme channel="624af40c004f8000079b784d" start="20261205230700 +0000" stop="20261206012100 +0000">
+    <title>Runaway Jury</title>
+    <episode-num system="original-air-date">20031009000000 +0000</episode-num>
+    <desc>Un miembro jurado se une a un "asesor" que trata de manipular el juicio</desc>
+    <icon src="https://images.pluto.tv/episodes/6925d5518e21e6575a55beab/poster_1764087129131.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20031009</date>
+    <series-id system="pluto">6925d5508e21e6575a55be8b</series-id>
+    <category>Thriller</category>
+    <category>Movie</category>
   </programme>
-  <programme channel="6254598f5083f800076d8563" start="20261205060000 +0000" stop="20261205070000 +0000">
-    <title>Bob Esponja Pantalones Cuadrados</title>
-    <live />
-    <episode-num system="original-air-date">20261205060000 +0000</episode-num>
-    <desc>Bob Esponja Pantalones Cuadrados</desc>
-    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
-    <category>Series</category>
+  <programme channel="624af40c004f8000079b784d" start="20261206012100 +0000" stop="20261206031000 +0000">
+    <title>Runner, Runner</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Richie cree que lo estafaron,  va a Costa Rica para enfrentar a un magnate.</desc>
+    <icon src="https://images.pluto.tv/episodes/690369c6d2a007fabafe8e6d/poster_1761849843786.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>00010101</date>
+    <series-id system="pluto">690369c5d2a007fabafe8e4d</series-id>
+    <category>Thriller</category>
+    <category>Movie</category>
   </programme>
-  <programme channel="6254598f5083f800076d8563" start="20261205070000 +0000" stop="20261205080000 +0000">
-    <title>Bob Esponja Pantalones Cuadrados</title>
-    <live />
-    <episode-num system="original-air-date">20261205070000 +0000</episode-num>
-    <desc>Bob Esponja Pantalones Cuadrados</desc>
-    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
-    <category>Series</category>
+  <programme channel="624af40c004f8000079b784d" start="20261206031000 +0000" stop="20261206051900 +0000">
+    <title>Street Kings</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Un veterano de LAPD debe ir en contra de la cultura policial de la que formó parte toda su carrera.</desc>
+    <icon src="https://images.pluto.tv/episodes/6925d6bc270d239ba3b432bf/poster_1764087489196.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>00010101</date>
+    <series-id system="pluto">6925d6bb270d239ba3b432a0</series-id>
+    <category>Action</category>
+    <category>Movie</category>
   </programme>
-  <programme channel="6254598f5083f800076d8563" start="20261205080000 +0000" stop="20261205090000 +0000">
-    <title>Bob Esponja Pantalones Cuadrados</title>
-    <live />
-    <episode-num system="original-air-date">20261205080000 +0000</episode-num>
-    <desc>Bob Esponja Pantalones Cuadrados</desc>
-    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="6254598f5083f800076d8563" start="20261205090000 +0000" stop="20261205100000 +0000">
-    <title>Bob Esponja Pantalones Cuadrados</title>
-    <live />
-    <episode-num system="original-air-date">20261205090000 +0000</episode-num>
-    <desc>Bob Esponja Pantalones Cuadrados</desc>
-    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="6254598f5083f800076d8563" start="20261205100000 +0000" stop="20261205110000 +0000">
-    <title>Bob Esponja Pantalones Cuadrados</title>
-    <live />
-    <episode-num system="original-air-date">20261205100000 +0000</episode-num>
-    <desc>Bob Esponja Pantalones Cuadrados</desc>
-    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="6254598f5083f800076d8563" start="20261205110000 +0000" stop="20261205120000 +0000">
-    <title>Bob Esponja Pantalones Cuadrados</title>
-    <live />
-    <episode-num system="original-air-date">20261205110000 +0000</episode-num>
-    <desc>Bob Esponja Pantalones Cuadrados</desc>
-    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="6254598f5083f800076d8563" start="20261205120000 +0000" stop="20261205130000 +0000">
-    <title>Bob Esponja Pantalones Cuadrados</title>
-    <live />
-    <episode-num system="original-air-date">20261205120000 +0000</episode-num>
-    <desc>Bob Esponja Pantalones Cuadrados</desc>
-    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="6254598f5083f800076d8563" start="20261205130000 +0000" stop="20261205140000 +0000">
-    <title>Bob Esponja Pantalones Cuadrados</title>
-    <live />
-    <episode-num system="original-air-date">20261205130000 +0000</episode-num>
-    <desc>Bob Esponja Pantalones Cuadrados</desc>
-    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
-    <category>Series</category>
+  <programme channel="624af40c004f8000079b784d" start="20261206051900 +0000" stop="20261206073200 +0000">
+    <title>La Emboscada</title>
+    <episode-num system="original-air-date">19990415000000 +0000</episode-num>
+    <desc>Cuando el ladrón profesional Robert MacDougal  se ve envuelto en un juego de intrigas internacionales, con la investigadora  Gin Baker , los fraudes y trampas policiacas empiezan.</desc>
+    <icon src="https://images.pluto.tv/episodes/6ace44a376e9053cddc428ff/poster_1791902884101.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>19990415</date>
+    <series-id system="pluto">6ace44a376e9053cddc428e0</series-id>
+    <category>Drama</category>
+    <category>Movie</category>
   </programme>
   <programme channel="6254598f5083f800076d8563" start="20261205140000 +0000" stop="20261205150000 +0000">
     <title>Bob Esponja Pantalones Cuadrados</title>
@@ -637,8 +513,8 @@
     <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
     <category>Series</category>
+    <category>Children</category>
   </programme>
   <programme channel="6254598f5083f800076d8563" start="20261205150000 +0000" stop="20261205160000 +0000">
     <title>Bob Esponja Pantalones Cuadrados</title>
@@ -648,8 +524,8 @@
     <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
     <category>Series</category>
+    <category>Children</category>
   </programme>
   <programme channel="6254598f5083f800076d8563" start="20261205160000 +0000" stop="20261205170000 +0000">
     <title>Bob Esponja Pantalones Cuadrados</title>
@@ -659,8 +535,8 @@
     <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
     <category>Series</category>
+    <category>Children</category>
   </programme>
   <programme channel="6254598f5083f800076d8563" start="20261205170000 +0000" stop="20261205180000 +0000">
     <title>Bob Esponja Pantalones Cuadrados</title>
@@ -670,8 +546,8 @@
     <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
     <category>Series</category>
+    <category>Children</category>
   </programme>
   <programme channel="6254598f5083f800076d8563" start="20261205180000 +0000" stop="20261205190000 +0000">
     <title>Bob Esponja Pantalones Cuadrados</title>
@@ -681,8 +557,8 @@
     <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
     <category>Series</category>
+    <category>Children</category>
   </programme>
   <programme channel="6254598f5083f800076d8563" start="20261205190000 +0000" stop="20261205200000 +0000">
     <title>Bob Esponja Pantalones Cuadrados</title>
@@ -692,8 +568,8 @@
     <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
     <category>Series</category>
+    <category>Children</category>
   </programme>
   <programme channel="6254598f5083f800076d8563" start="20261205200000 +0000" stop="20261205210000 +0000">
     <title>Bob Esponja Pantalones Cuadrados</title>
@@ -703,8 +579,8 @@
     <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
     <category>Series</category>
+    <category>Children</category>
   </programme>
   <programme channel="6254598f5083f800076d8563" start="20261205210000 +0000" stop="20261205220000 +0000">
     <title>Bob Esponja Pantalones Cuadrados</title>
@@ -714,7 +590,106 @@
     <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
-    <category>Children</category>
     <category>Series</category>
+    <category>Children</category>
+  </programme>
+  <programme channel="6254598f5083f800076d8563" start="20261205220000 +0000" stop="20261205230000 +0000">
+    <title>Bob Esponja Pantalones Cuadrados</title>
+    <live />
+    <episode-num system="original-air-date">20261205220000 +0000</episode-num>
+    <desc>Bob Esponja Pantalones Cuadrados</desc>
+    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
+    <category>Series</category>
+    <category>Children</category>
+  </programme>
+  <programme channel="6254598f5083f800076d8563" start="20261205230000 +0000" stop="20261206000000 +0000">
+    <title>Bob Esponja Pantalones Cuadrados</title>
+    <live />
+    <episode-num system="original-air-date">20261205230000 +0000</episode-num>
+    <desc>Bob Esponja Pantalones Cuadrados</desc>
+    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
+    <category>Series</category>
+    <category>Children</category>
+  </programme>
+  <programme channel="6254598f5083f800076d8563" start="20261206000000 +0000" stop="20261206010000 +0000">
+    <title>Bob Esponja Pantalones Cuadrados</title>
+    <live />
+    <episode-num system="original-air-date">20261206000000 +0000</episode-num>
+    <desc>Bob Esponja Pantalones Cuadrados</desc>
+    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
+    <category>Series</category>
+    <category>Children</category>
+  </programme>
+  <programme channel="6254598f5083f800076d8563" start="20261206010000 +0000" stop="20261206020000 +0000">
+    <title>Bob Esponja Pantalones Cuadrados</title>
+    <live />
+    <episode-num system="original-air-date">20261206010000 +0000</episode-num>
+    <desc>Bob Esponja Pantalones Cuadrados</desc>
+    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
+    <category>Series</category>
+    <category>Children</category>
+  </programme>
+  <programme channel="6254598f5083f800076d8563" start="20261206020000 +0000" stop="20261206030000 +0000">
+    <title>Bob Esponja Pantalones Cuadrados</title>
+    <live />
+    <episode-num system="original-air-date">20261206020000 +0000</episode-num>
+    <desc>Bob Esponja Pantalones Cuadrados</desc>
+    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
+    <category>Series</category>
+    <category>Children</category>
+  </programme>
+  <programme channel="6254598f5083f800076d8563" start="20261206030000 +0000" stop="20261206040000 +0000">
+    <title>Bob Esponja Pantalones Cuadrados</title>
+    <live />
+    <episode-num system="original-air-date">20261206030000 +0000</episode-num>
+    <desc>Bob Esponja Pantalones Cuadrados</desc>
+    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
+    <category>Series</category>
+    <category>Children</category>
+  </programme>
+  <programme channel="6254598f5083f800076d8563" start="20261206040000 +0000" stop="20261206050000 +0000">
+    <title>Bob Esponja Pantalones Cuadrados</title>
+    <live />
+    <episode-num system="original-air-date">20261206040000 +0000</episode-num>
+    <desc>Bob Esponja Pantalones Cuadrados</desc>
+    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
+    <category>Series</category>
+    <category>Children</category>
+  </programme>
+  <programme channel="6254598f5083f800076d8563" start="20261206050000 +0000" stop="20261206060000 +0000">
+    <title>Bob Esponja Pantalones Cuadrados</title>
+    <live />
+    <episode-num system="original-air-date">20261206050000 +0000</episode-num>
+    <desc>Bob Esponja Pantalones Cuadrados</desc>
+    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
+    <category>Series</category>
+    <category>Children</category>
+  </programme>
+  <programme channel="6254598f5083f800076d8563" start="20261206060000 +0000" stop="20261206070000 +0000">
+    <title>Bob Esponja Pantalones Cuadrados</title>
+    <live />
+    <episode-num system="original-air-date">20261206060000 +0000</episode-num>
+    <desc>Bob Esponja Pantalones Cuadrados</desc>
+    <icon src="https://images.pluto.tv/series/67ad2e6e8344dd93339b7e69/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">67ad2e6e8344dd93339b7e69</series-id>
+    <category>Series</category>
+    <category>Children</category>
   </programme>
 </tv>
