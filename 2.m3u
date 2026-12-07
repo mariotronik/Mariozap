@@ -485,11 +485,13 @@ http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/127685.m3u8
 
 #EXTINF:-1 tvg-name="La Pantera Rosa 24/7" tvg-logo="https://i.pinimg.com/originals/40/35/fd/4035fd50756c96bc668643c98f246ef3.png" group-title="🧸 24/7 - Dibujos Animados",La Pantera Rosa 24/7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
+http://noatv.xyz:8080/live/999777/999777/28756.m3u8
 http://miotv.cc:8080/live/tanogrijalva/MfBQu2PVwt/462930.m3u8
 
 
 #EXTINF:-1 tvg-name="Tom and Jerry 24/7" tvg-logo="https://raw.githubusercontent.com/mariotronik/LOGOS/refs/heads/main/png-clipart-tom-and-jerry-tom-and-jerry-rw.png" group-title="🧸 24/7 - Dibujos Animados",Tom And Jerry 24/7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
+http://noatv.xyz:8080/live/999777/999777/28786.m3u8
 http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/53209.m3u8
 http://miotv.cc:8080/live/tanogrijalva/MfBQu2PVwt/479406.m3u8
 
@@ -503,6 +505,21 @@ http://xui.ixtchel.site/live/rslamtv/dURqhHSswZ/625.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
 http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/490991.m3u8
 https://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/53209.m3u8
+
+
+#EXTINF:-1 tvg-name="Me Bean" tvg-logo="https://raw.githubusercontent.com/mariotronik/LOGOS/refs/heads/main/mr-bean-rowan-atkinson-16.png" group-title="🧸 24/7 - Dibujos Animados",Mr Bean 24/7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
+http://noatv.xyz:8080/live/999777/999777/28769.m3u8
+
+
+#EXTINF:-1 tvg-name="Los tres chiflados" tvg-logo="https://raw.githubusercontent.com/mariotronik/LOGOS/refs/heads/main/los%20tres%20chiflados.png" group-title="🧸 24/7 - Dibujos Animados",Los tres Chiflados 24/7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
+http://noatv.xyz:8080/live/999777/999777/28759.m3u8
+
+#EXTINF:-1 tvg-name="50 clasicos de disney" tvg-logo="https://raw.githubusercontent.com/mariotronik/LOGOS/refs/heads/main/clasicosdisney.png" group-title="🧸 24/7 - Dibujos Animados",50 Clasicos de Disney
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
+http://noatv.xyz:8080/live/999777/999777/1777131.m3u8
+
 
 #EXTINF:-1 tvg-id="ADULT SWIM HD.ar" tvg-logo="https://i.postimg.cc/HWv2kQ9N/Logo-1.png"  group-title="Cine y Series", ADULT SWIM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
@@ -760,7 +777,8 @@ https://jmp2.uk/plu-5dcddfcb229eff00091b6bdf.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7a/Logonetflix.png" group-title="Cine y Series", NETFLIX
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
+http://noatv.xyz:8080/live/999777/999777/28771.m3u8
 http://iptvpremium.ink:55577/live/Dimensionades25/Dimensionades25/252228.m3u8
 
 
@@ -866,6 +884,7 @@ http://siriustv.lat:8000/play/a09v/index.m3u8
 
 #EXTINF:-1 tvg-id"Marvel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/Marvel_Cinematic_Universe.png?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled/revision/latest/scale-to-width-down/284?cb=20200225033448&path-prefix=es" group-title="24/7 Horas", MARVEL STUDIO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
+http://noatv.xyz:8080/live/999777/999777/28765.m3u8
 http://23.153.217.158:8080/live/950056120tv/x334rews27/281251.m3u8
 
 #EXTINF:-1 tvg-id"Marvel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/Marvel_Cinematic_Universe.png?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled/revision/latest/scale-to-width-down/284?cb=20200225033448&path-prefix=es" group-title="24/7 Horas", MARVEL STUDIO 2
