@@ -255,14 +255,15 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/espn5-mux/playlist.m3u8
 #KODIPROP:inputstream.adaptive.license_key=5fc7b662e69c0fbf8d39691166b1c919:89157cdd25df25d56f1ecccee3850888
 #EXTINF:-1 tvg-id="tcc-ESPN6.uy" tvg-name="ESPN 6" tvg-logo="https://foros.forounivers.com/uploads/monthly_2024_02/large.ESPN6.png.5952c88e89550d75dce469022802382d.png" group-title="Deportes", ESPN 6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
-http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/espn6-mux/playlist.m3u8 http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/116313.m3u8
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/espn6-mux/playlist.m3u8 
+http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/116313.m3u8
 
 
 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=5fc7b662e69c0fbf8d39691166b1c919:89157cdd25df25d56f1ecccee3850888
 #EXTINF:-1 tvg-id="tcc-ESPN7.uy" tvg-name="ESPN 7" tvg-logo="https://foros.forounivers.com/uploads/monthly_2024_02/large.ESPN7.png.375178ffb0546e7726739cc46c854e09.png" group-title="Deportes", ESPN 7
-EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
 https://bantel-cdn1.iptvperu.tv:1936/prueba.vlc/espn7-mux/playlist.m3u8
 http://liketv.xyz/alerua5897/24681012/142.m3u8
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/ESPN7/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DESPN7_stream_hu&_cdn_session=3534412477&_cdn_token=f1651ec4d9fe391d3c2fb7239c904ce251c247fa
@@ -307,7 +308,6 @@ http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=MDI1IFVTQTogYmVJTiAvIGJlSU4g
 #EXTINF:-1 tvg-id="FOX SPORTS ARGENTINA AR" tvg-name="FOX SPORTS ARGENTINA AR" tvg-logo="https://github.com/masterentertainment/listas/blob/main/logos/FOXSP.png?raw=true" group-title="Deportes",FOX SPORTS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
 http://cdn-zapster-ros.trapemn.tv:1935/prueba_block/FoxSports1.stream/chunks.m3u8
-
 http://45.188.229.33:8000/play/a1dh/index.m3u8
 
 
@@ -499,10 +499,10 @@ http://miotv.cc:8080/live/tanogrijalva/MfBQu2PVwt/479406.m3u8
 http://xui.ixtchel.site/live/rslamtv/dURqhHSswZ/625.m3u8
 
 
-#EXTINF:-1 https://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/53209.m3u8-name="El reino infantil 24/7" tvg-logo="https://www.elreinoinfantil.com/wp-content/uploads/2025/04/Contenedor_Logo_ERI_Nube_White-1.png" group-title="🧸 24/7 - Dibujos Animados",El Reino Infantil 24/7
+#EXTINF:-1 tvg-name="El reino infantil 24/7" tvg-logo="https://www.elreinoinfantil.com/wp-content/uploads/2025/04/Contenedor_Logo_ERI_Nube_White-1.png" group-title="🧸 24/7 - Dibujos Animados",El Reino Infantil 24/7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
 http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/490991.m3u8
-
+https://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/53209.m3u8
 
 #EXTINF:-1 tvg-id="ADULT SWIM HD.ar" tvg-logo="https://i.postimg.cc/HWv2kQ9N/Logo-1.png"  group-title="Cine y Series", ADULT SWIM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
@@ -513,8 +513,8 @@ http://cdn-zapster-ros.trapemn.tv:1935/Zapster/Adult_Swim.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="fx_peru" tvg-name="FX HD" tvg-logo="https://raw.githubusercontent.com/mariotronik/LOGOS/refs/heads/main/fx.png"  group-title="Cine y Series",FX
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
-https://cdn4.eco.cdn.moderntv.eu/econocable/stream/FX/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DFX_stream_gv&_cdn_session=3534419949&_cdn_token=bac12bbb4231517533cc4ecabd6d669cce58fbd8
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/fx-key/playlist.m3u8
+https://cdn4.eco.cdn.moderntv.eu/econocable/stream/FX/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DFX_stream_gv&_cdn_session=3534419949&_cdn_token=bac12bbb4231517533cc4ecabd6d669cce58fbd8
 http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=MzMxIExBVDogU3BhY2U=&t=p&f=.m3u8
 
 
