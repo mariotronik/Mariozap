@@ -174,7 +174,8 @@ https://joy.nx-pc.edge-apps.net/hls/56cl9-6dffj-hb9op-hik52.m3u8
 
 
 #EXTINF:-1 tvg-id="mov-ESPNPREMIUM.ar" tvg-name="mov-ESPNPREMIUM.ar" tvg-logo="https://raw.githubusercontent.com/mariotronik/LOGOS/refs/heads/main/ESPN_PREMIUM%20FINAL.png" group-title="Deportes",ESPN PREMIUM OPC3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
+http://daleplaytv.vip/live/9C00D37FA7BB/D37FA7BB9C00/149087.m3u8
 http://cdn-zapster-ros.trapemn.tv:1935/prueba_block/ESPN_Premium_HD/chunks.m3u8?nimblesessionid=83355502
 http://liketv.xyz:80/live/alerua5897/24681012/7247.m3u8
 http://158.172.155.130:8000/play/a0ao/index.m3u8
