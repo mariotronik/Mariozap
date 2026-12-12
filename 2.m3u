@@ -167,6 +167,7 @@ http://38.210.3.64:8090/play/a0ke/index.m3u8
 
 #EXTINF:-1 tvg-id="mov-ESPNPREMIUM.ar" tvg-name="mov-ESPNPREMIUM.ar" tvg-logo="https://raw.githubusercontent.com/mariotronik/LOGOS/refs/heads/main/ESPN_PREMIUM%20FINAL.png" group-title="Deportes",ESPN PREMIUM OPC2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
+http://noatv.xyz:8080/live/999777/999777/968047.m3u8
 http://31.43.191.125:8080/live/VIP016791749981058488/38905ffedbc8/4828.m3u8
 http://31.43.191.125:8080/live/restream/restream/4828.m3u8
 https://joy.nx-pc.edge-apps.net/hls/56cl9-6dffj-hb9op-hik52.m3u8
