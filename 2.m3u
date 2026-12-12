@@ -553,6 +553,7 @@ http://45.186.254.75:8000/play/a07l/index.m3u8
 #KODIPROP:inputstream.adaptive.license_key=55b47390cf9e4997dae6dac85e057875:fa39e855543c5d70f30600d59e5e4c1b
 #EXTINF:-1 tvg-id="CINEMAX.ar" tvg-name="CINEMAX" CUID="43" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344640/awvuauzeynupv9g4w55w.png" group-title="Cine y Series", CINEMAX
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
+http://noatv.xyz:8080/live/999777/999777/1777018.m3u8
 https://joy.nx-pc.edge-apps.net/hls/al2ac-boi6d-kl95l-3n20j.m3u8
 http://190.61.43.118:45000/play/a07b/index.m3u8
 
@@ -889,6 +890,7 @@ http://siriustv.lat:8000/play/a09v/index.m3u8
 
 #EXTINF:-1 tvg-id"Marvel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/Marvel_Cinematic_Universe.png?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled/revision/latest/scale-to-width-down/284?cb=20200225033448&path-prefix=es" group-title="24/7 Horas", MARVEL STUDIO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
+https://183.giatvcdn.com/ssh101/ssh101/imcu/playlist.m3u8
 http://noatv.xyz:8080/live/999777/999777/28765.m3u8
 http://23.153.217.158:8080/live/950056120tv/x334rews27/281251.m3u8
 
@@ -909,6 +911,7 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Chespirito 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/10/Chespirito.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="24/7 Horas", CHESPIRITO 24/7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
+http://noatv.xyz:8080/live/999777/999777/28728.m3u8
 http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/462925.m3u8
 
 
