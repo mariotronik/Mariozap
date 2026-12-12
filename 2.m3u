@@ -205,10 +205,17 @@ http://noatv.xyz:8080/live/999777/999777/9155.m3u8
 http://cdn-zapster-ros.trapemn.tv:1935/CD_LATAMfg127/TyC_Sports/playlist.m3u8
 
 
+
 #EXTINF:-1 tvg-id="TYC SPORTS.ar" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/8wjzn31605555626.png" group-title="Deportes", TYC SPORTS opc2
 #EXTVLCOPT:http-referrer=https://play.tycsports.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
 https://live-04-11-tyc24.vodgc.net/tyc24/index.m3u8
+
+
+#EXTINF:-1 tvg-id="TYC SPORTS.ar" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/8wjzn31605555626.png" group-title="Deportes", TYC SPORTS opc3
+#EXTVLCOPT:http-referrer=https://play.tycsports.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
+http://superxlatino.com:8880/live/Jona2026/ZJhJqr94n4Wr/327918.m3u8
 
 
 
