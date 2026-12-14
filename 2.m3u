@@ -965,7 +965,7 @@ https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/v2/stitch/hls/channe
 
 #EXTINF:-1 tvg-id="Quiero Musica" tvg-name="Quiero musica" tvg-logo="https://raw.githubusercontent.com/mariotronik/LOGOS/refs/heads/main/252352.png" group-title="Noticias", Quiero Musica
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
-https://palenciana94.site:443/live/jorgebe2025/jorge943885858/86482.m3u8
+https://palenciana94.site:443/live/jorgebe2025/jorge943885858/86482.ts
 
 
 
