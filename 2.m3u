@@ -4,6 +4,7 @@
 #KODIPROP:inputstream.adaptive.license_key=194e53184a424ce6989ad82c5f28fbc5:65d60c5cc4de031172be0a6a51edb
 #EXTINF:-1 tvg-id="VOLVER.ar" tvg-name="VOLVER" CUID="57" tvg-logo="https://raw.githubusercontent.com/masterentertainment/listas/refs/heads/main/logos/VLVER.png" group-title="argentina",VOLVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
+http://190.7.19.197:9000/play/a048/index.m3u8
 https://joy.nx-pc.edge-apps.net/hls/9c3on-i089p-mnmkk-jpi5f.m3u8
 
 
@@ -306,16 +307,15 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn_premium.stream/chunks.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-http://179.0.104.255:8010/play/a04z/index.m3u8
 http://31.43.191.125:8080/live/vip2371775319895/9265b2325e78/251.m3u8
-http://23.153.217.158:8080/live/950056120tv/x334rews27/60351.m3u8
-http://45.134.141.161:2200/ARG/Formula_1_HD/tracks-v1a1/mono.m3u8
+http://013tv.com:8080/F24657/f44540b5/1672
 
 
 
 
 #EXTINF:-1 tvg-name="Bein sport extra" tvg-id="Bein sport extra" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ee/BeIN_Sports_Xtra_en_Espanol.webp/revision/latest?cb=20240923145223" group-title="Deportes", Bein sport extra esperar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
+https://bein-esp-xumo.amagi.tv/playlist.m3u8
 http://liketv.xyz/live/alerua5897/24681012/7198.m3u8
 http://liketv.xyz:80/live/alerua5897/24681012/7198.m3u8
 http://liketv.xyz/live/alerua5897/24681012/7198.m3u8
