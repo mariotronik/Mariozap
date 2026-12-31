@@ -30,9 +30,11 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/dash/enc/o09knwldwh/out/v1/1
 
 
 
-#EXTINF:-1 tvg-id="Adukt Swin" tvg-name="Adult Swin" tvg-logo="https://i.postimg.cc/HWv2kQ9N/Logo-1.png" group-title="🧸 24/7 - Dibujos Animados",Adult SWHIN
+#EXTINF:-1 tvg-id="ADULT SWIM HD.ar" tvg-logo="https://i.postimg.cc/HWv2kQ9N/Logo-1.png"  group-title="Cine y Series", ADULT SWIM
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b6e4e7306f1dac49fceecc6ce0bebe1d:6d02fe9fc3938bb268405ad1693f0a5a
+#KODIPROP:inputstream.adaptive.license_key=4e63e6ecde4f9cd9e68021b4c9af2d21:438e6d40e9952362eef1c690c5f8455a
 https://edge-live08-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4ODk1Mjk0Iiwic2lwIjoiMTg2LjEyMy4xNTYuMjAzIiwicGF0aCI6Ii9saXZlL2M2ZWRzL1RlbGVmZUhEL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiNWE0ZjQ1M2JhMTU0Y2ZhNiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzMTYiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.tf5qLOC0YmyJFrXhF2fa0t3S86glU9IRO4MDRAYEEjxmqdV0g5mMMDwgNQJU10NUTchAFDhbDTuj6GIImLSYmA==/live/c3eds/Adult_Swim/SA_Live_dash_enc/Adult_Swim.mpd|Origin=https://portal.app.flow.com.ar
+
+
