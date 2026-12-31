@@ -499,6 +499,7 @@ http://cdn5.eco.cdn.moderntv.eu/econocable/stream/DREAMWORKS/40-hls/live-media.m
 
 #EXTINF:-1 tvg-name="Looney Tunes 24/7" tvg-logo="https://raw.githubusercontent.com/mariotronik/LOGOS/refs/heads/main/Looney%20tunes.png" group-title="🧸 24/7 - Dibujos Animados",Looney Tunes 24/7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
+http://redworld.pro:8880/live/Cesarleiva67/qKaCXk333NC2/526465.m3u8
 http://redworld.pro:8880/live/Cesarleiva67/qKaCXk333NC2/526464.m3u8
 http://myultratv.com:8080/live/43katu39wa35ke87/72maxe529weda74/281181.m3u8
 http://xui.ixtchel.site/live/rslamtv/dURqhHSswZ/680.m3u8
